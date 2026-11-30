@@ -387,5 +387,7 @@
   "vmct_i18n_patches.mts.readout.scope.ammo": "弹药 %s",
   "vmct_i18n_patches.mts.readout.scope.reloading": "装填中",
   "vmct_i18n_patches.mts.readout.scope.grenade": "榴弹 %s",
-  "vmct_i18n_patches.mts.readout.scope.coax": "同轴 %s"
+  "vmct_i18n_patches.mts.readout.scope.coax": "同轴 %s",
+  "vmct_i18n_patches.mts.tooltip.engine.accepted_fluids": "可用流体燃料：",
+  "vmct_i18n_patches.mts.tooltip.engine.fuel_type.diesel": "柴油"
 }

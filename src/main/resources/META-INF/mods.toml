@@ -4,7 +4,7 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "vmct_i18n_patches"
-version = "1.0.0"
+version = "1.0.1"
 # Publish localization fixes for multiple mods under the VM translation group's name.
 # Use the top.vmct package namespace and credit Maxing in the mod metadata.
 displayName = "VM汉化组本地化补丁"

@@ -11,6 +11,8 @@
     "ConfigToggleRenderMixin",
     "ConfigToggleTooltipMixin",
     "DebugChatMixin",
+    "EngineLanguageKeyMixin",
+    "EngineTooltipMixin",
     "EntityReadoutMixin",
     "FontDataMixin",
     "InstrumentReadoutMixin",

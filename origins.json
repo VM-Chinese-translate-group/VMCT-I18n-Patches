@@ -769,7 +769,9 @@
     "vmct_i18n_patches.mts.warning.config_backup": "minecrafttransportsimulator.systems.ConfigSystem#loadConfig",
     "vmct_i18n_patches.mts.warning.config_missing": "minecrafttransportsimulator.systems.ConfigSystem#loadConfig",
     "vmct_i18n_patches.mts.warning.config_no_backup": "minecrafttransportsimulator.systems.ConfigSystem#loadConfig",
-    "vmct_i18n_patches.mts.warning.panel_missing": "minecrafttransportsimulator.guis.instances.GUIPanel#<init>"
+    "vmct_i18n_patches.mts.warning.panel_missing": "minecrafttransportsimulator.guis.instances.GUIPanel#<init>",
+    "vmct_i18n_patches.mts.tooltip.engine.accepted_fluids": "minecrafttransportsimulator.systems.LanguageSystem#ITEMINFO_ENGINE_FLUIDS; minecrafttransportsimulator.items.instances.ItemPartEngine#addTooltipLines",
+    "vmct_i18n_patches.mts.tooltip.engine.fuel_type.diesel": "assets/belroftmotors/jsondefs/parts/engine_flatliner_h8.json#engine.fuelType; minecrafttransportsimulator.items.instances.ItemPartEngine#addTooltipLines"
   },
   "literals": {
     "vmct_i18n_patches.mts.booklet.contents": {

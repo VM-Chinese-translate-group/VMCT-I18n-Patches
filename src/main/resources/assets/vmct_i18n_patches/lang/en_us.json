@@ -387,5 +387,7 @@
   "vmct_i18n_patches.mts.readout.scope.ammo": "AMMO %s",
   "vmct_i18n_patches.mts.readout.scope.reloading": "RELOADING",
   "vmct_i18n_patches.mts.readout.scope.grenade": "AGS %s",
-  "vmct_i18n_patches.mts.readout.scope.coax": "COAX %s"
+  "vmct_i18n_patches.mts.readout.scope.coax": "COAX %s",
+  "vmct_i18n_patches.mts.tooltip.engine.accepted_fluids": "Takes Fluids: ",
+  "vmct_i18n_patches.mts.tooltip.engine.fuel_type.diesel": "diesel"
 }
