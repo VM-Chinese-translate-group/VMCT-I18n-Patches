@@ -1,24 +1,25 @@
 name: Prune old patch releases
 on:
-  schedule:
-    - cron: '17 20 * * *'
+  workflow_run:
+    workflows: [Build and publish localization patch]
+    types: [completed]
   workflow_dispatch:
-    inputs:
-      apply:
-        description: Delete expired releases
-        type: boolean
-        default: false
 
 permissions:
   contents: read
 
 concurrency:
-  group: prune-patch-releases
+  group: prune-patch-releases-${{ github.event.workflow_run.head_branch || 'preview' }}
   cancel-in-progress: false
 
 jobs:
   prune:
-    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    if: >-
+      (github.event_name == 'workflow_dispatch' &&
+       github.ref_name == github.event.repository.default_branch) ||
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -27,14 +28,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.event.repository.default_branch }}
           persist-credentials: false
       - name: Prune old patch releases
         env:
           GH_TOKEN: ${{ github.token }}
-          APPLY: ${{ github.event_name == 'schedule' || inputs.apply }}
+          PUBLISHED_TARGET: ${{ github.event.workflow_run.head_branch }}
+          PUBLISHED_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
-          if [[ "$APPLY" == 'true' ]]; then
-            python3 prune_releases.py --apply
+          if [[ "$GITHUB_EVENT_NAME" == 'workflow_run' ]]; then
+            python3 prune_releases.py --published-tag "$PUBLISHED_TARGET-$PUBLISHED_SHA"
           else
             python3 prune_releases.py
           fi

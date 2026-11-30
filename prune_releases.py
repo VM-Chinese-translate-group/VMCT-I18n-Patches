@@ -56,11 +56,11 @@ def releases(repo, token):
         page += 1
 
 
-def plan(all_releases, referenced):
+def plan(all_releases, referenced, target=None):
     groups = defaultdict(list)
     for release in all_releases:
         match = PATCH_TAG.fullmatch(release["tag_name"])
-        if match and not release["draft"] and release["published_at"]:
+        if match and (target is None or match[1] == target) and not release["draft"] and release["published_at"]:
             groups[match[1]].append(release)
 
     expired = []
@@ -79,27 +79,39 @@ def plan(all_releases, referenced):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--apply", action="store_true")
+    parser.add_argument("--published-tag", help="Release from a successful patch publication")
     args = parser.parse_args()
     repo = os.environ["GITHUB_REPOSITORY"]
     token = os.environ.get("GH_TOKEN")
-    if args.apply and not token:
-        parser.error("--apply requires GH_TOKEN")
+    target = None
+    if args.published_tag:
+        match = PATCH_TAG.fullmatch(args.published_tag)
+        if not match:
+            parser.error("Invalid patch release tag")
+        if not token:
+            parser.error("--published-tag requires GH_TOKEN")
+        target = match[1]
 
     all_releases = list(releases(repo, token))
-    candidates = plan(all_releases, referenced_tags())
+    referenced = referenced_tags()
+    if target is not None and (args.published_tag not in referenced or not any(
+            release["tag_name"] == args.published_tag and not release["draft"] and release["published_at"]
+            for release in all_releases)):
+        print(f"No published release referenced by metadata for {args.published_tag}")
+        return
+    candidates = plan(all_releases, referenced, target)
     if not candidates:
         print("No expired patch releases")
         return
-    if not args.apply:
+    if target is None:
         for release in candidates:
             print(f"Would delete release {release['tag_name']}")
         return
 
     for status in ("queued", "in_progress", "waiting", "pending"):
-        runs = api(f"repos/{repo}/actions/workflows/build.yml/runs?status={status}&per_page=1", token)
+        runs = api(f"repos/{repo}/actions/workflows/build.yml/runs?branch={target}&status={status}&per_page=1", token)
         if runs["workflow_runs"]:
-            print("Patch publication is active. Deferring cleanup to the next run.")
+            print(f"Another {target} publication is active. Deferring cleanup.")
             return
 
     # Refresh the references after checking for active publishers, before deleting any release.
