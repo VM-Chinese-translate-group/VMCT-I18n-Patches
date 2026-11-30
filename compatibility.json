@@ -1,6 +1,7 @@
 {
   "target": "mts",
   "patchId": "vmct_i18n_patches",
+  "author": "VM汉化组",
   "compatibility": [
     {
       "targetVersion": "25.0.0",

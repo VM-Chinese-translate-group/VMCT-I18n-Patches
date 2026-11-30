@@ -221,6 +221,7 @@ def build(args):
     version = (HERE / "VERSION").read_text(encoding="ascii").strip()
     compatibility = (HERE / "compatibility.json").read_bytes()
     definition = json.loads(compatibility)
+    author = definition["author"].replace("\\", "\\\\")
     origins = load_json(HERE / "origins.json")
     supported_mts = origins["mts_version"]
     with ZipFile(args.mts) as original:
@@ -305,9 +306,10 @@ def build(args):
         staging = scratch / output.name
         with ZipFile(staging, "w", compression=ZIP_DEFLATED) as jar:
             jar.writestr("compatibility.json", compatibility)
+            jar.writestr(f"licenses/{definition['target']}.txt", (HERE / "LICENSE").read_bytes())
             jar.writestr("patch.properties",
                          f"format=1\ntarget={definition['target']}\nid={definition['patchId']}\n"
-                         f"patchVersion={version}\nmixins={MIXINS}\n")
+                         f"patchVersion={version}\nauthor={author}\nmixins={MIXINS}\n")
             jar.writestr(MIXINS, json.dumps(mixins, indent=2) + "\n")
             for path in sorted(resources.rglob("*")):
                 if path.is_file() and path.name != MIXINS:
