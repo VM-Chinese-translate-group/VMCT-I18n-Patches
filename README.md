@@ -1,15 +1,21 @@
-# VMCT-I18n Patches
+# The One Probe 本地化补丁
 
-此仓库维护 [VM汉化组本地化补丁](https://github.com/VM-Chinese-translate-group/VMCT-I18n) 的独立补丁。每个目标模组有一个分支和独立 JAR。分支中的 `compatibility.json` 列出该补丁适用的所有目标版本、Minecraft 和加载器版本、运行端。
+使配置界面、预览提示和探针部分提示能够随 Minecraft 语言切换。
 
-| 分支 | 目标模组 | 目标版本 | 运行端 |
+## 兼容版本
+
+| Minecraft | Forge | The One Probe | 运行端 |
 | --- | --- | --- | --- |
-| [mts](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/mts) | 沉浸载具（Immersive Vehicles） | 25.0.0 | 客户端和服务端 |
-| [theoneprobe](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/theoneprobe) | The One Probe | 10.0.5 | 客户端 |
-| [openpartiesandclaims](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/openpartiesandclaims) | Open Parties and Claims | 0.33.0 | 客户端和服务端 |
+| 1.20.1 | 47.4.10 | 10.0.5 | 客户端 |
 
-## 维护补丁
+Forge 中目标版本标识为 `1.20.1-10.0.5`。入口根据[兼容清单](compatibility.json)匹配。补丁可处理客户端和单人游戏的对应提示。已由远程服务端拼接成普通英文的探针数据仍按原样显示。
 
-到对应分支查看构建说明、英文来源表和语言资源。新增上游版本时，请核对注入点，记录文本或贴图出处，并说明实际验证的界面。推荐复用已有语言键，方便资源包更新译文。
+## 构建和维护
 
-分支更新后，GitHub Actions 构建并发布补丁 JAR，再更新 [元数据仓库](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Metadata) 的兼容数据。一般安装只需入口模组，由入口自动选择补丁。也可以在本仓库的 Releases 下载独立 JAR。
+从仓库根目录执行，需要 Python 3.11 或更新版本、JDK 17 和已安装的 Forge 客户端依赖。
+
+```powershell
+python tools/vmct-i18n/patches/theoneprobe/build_patch.py --theoneprobe $probeJar --libraries $minecraftLibraries --java-home $jdk17
+```
+
+英文和简体中文使用标准 Minecraft 语言文件，键位于 `assets/vmct_i18n_theoneprobe/lang/`。[来源索引](tools/vmct-i18n/patches/theoneprobe/origins.json)记录各注入点的上游字面量。

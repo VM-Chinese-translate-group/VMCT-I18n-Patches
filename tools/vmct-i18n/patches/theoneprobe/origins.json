@@ -1,0 +1,589 @@
+{
+  "mcjty.theoneprobe.gui.GuiConfig": [
+    {
+      "method": "<init>()V",
+      "key": "vmct_i18n_theoneprobe.config.title",
+      "literal": "TOP Config",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.config.move_1",
+      "literal": "Click on corner in screenshot",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.config.move_2",
+      "literal": "to move tooltip there",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.config.placement",
+      "recipe": "\u0001Placement:",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.config.presets",
+      "recipe": "\u0001Presets:",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.config.scale",
+      "recipe": "\u0001Scale:",
+      "count": 1
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.config.style.default",
+      "literal": "Default style",
+      "count": 1,
+      "deferred": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.config.style.waila",
+      "literal": "WAILA style",
+      "count": 1,
+      "deferred": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.config.style.transparent",
+      "literal": "Full transparent style",
+      "count": 1,
+      "deferred": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.config.style.monochrome",
+      "literal": "Black & White style",
+      "count": 1,
+      "deferred": true
+    },
+    {
+      "method": "renderProbe",
+      "key": "vmct_i18n_theoneprobe.probe.fuel",
+      "literal": "Fuel: ",
+      "count": 1
+    },
+    {
+      "method": "renderProbe",
+      "key": "vmct_i18n_theoneprobe.config.preview.voltage",
+      "literal": "5 volts",
+      "count": 1
+    },
+    {
+      "method": "renderProbe",
+      "key": "vmct_i18n_theoneprobe.probe.error",
+      "literal": "Error: ",
+      "count": 1
+    },
+    {
+      "method": "renderProbe",
+      "key": "vmct_i18n_theoneprobe.config.preview.error",
+      "literal": "Oups!",
+      "count": 1
+    }
+  ],
+  "mcjty.theoneprobe.gui.GuiNote": [
+    {
+      "method": "<init>()V",
+      "key": "vmct_i18n_theoneprobe.note.title",
+      "literal": "note",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.heading",
+      "recipe": "Things you should know about\u0001 The One Probe",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.intro_1",
+      "recipe": "\u0001This mod can show a tooltip on screen",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.intro_2",
+      "recipe": "\u0001when you look at a block or an entity",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.pack",
+      "literal": "In this pack the probe is configured to be",
+      "count": 3
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.required",
+      "literal": "required in order to see the tooltip",
+      "count": 3,
+      "ordinal": 0
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.required_optional",
+      "literal": "required in order to see the tooltip",
+      "count": 3,
+      "ordinal": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.required",
+      "literal": "required in order to see the tooltip",
+      "count": 3,
+      "ordinal": 2
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.pack_not_required",
+      "literal": "In this pack the probe is configured to be not",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.enhanced_1",
+      "literal": "required to see extended information (when",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.enhanced_2",
+      "literal": "sneaking) but not for basic information",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.server_setting",
+      "literal": "This is set server side",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.options_1",
+      "literal": "Check out the 'Mod Options... for many client'",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.options_2",
+      "literal": "side configuration settings or sneak-right click",
+      "count": 1
+    },
+    {
+      "method": "m_88315_",
+      "key": "vmct_i18n_theoneprobe.note.options_3",
+      "literal": "this note for more user-friendly setup",
+      "count": 1
+    },
+    {
+      "method": "setInConfig",
+      "key": "vmct_i18n_theoneprobe.note.change_here",
+      "recipe": "\u0001\u0001You can change this here:",
+      "count": 1
+    },
+    {
+      "method": "setInConfig",
+      "key": "vmct_i18n_theoneprobe.note.setting.required",
+      "literal": "Needed",
+      "count": 1
+    },
+    {
+      "method": "setInConfig",
+      "key": "vmct_i18n_theoneprobe.note.setting.optional",
+      "literal": "Not needed",
+      "count": 1
+    },
+    {
+      "method": "setInConfig",
+      "key": "vmct_i18n_theoneprobe.note.setting.extended",
+      "literal": "Extended",
+      "count": 1
+    }
+  ],
+  "mcjty.theoneprobe.rendering.OverlayRenderer": [
+    {
+      "method": "getWaitingInfo",
+      "key": "vmct_i18n_theoneprobe.probe.log_error",
+      "literal": "Error (see log for details)!",
+      "count": 1
+    },
+    {
+      "method": "getWaitingEntityInfo",
+      "key": "vmct_i18n_theoneprobe.probe.log_error",
+      "literal": "Error (see log for details)!",
+      "count": 1
+    },
+    {
+      "method": "getWaitingInfo",
+      "key": "vmct_i18n_theoneprobe.probe.waiting",
+      "literal": "Waiting for server...",
+      "count": 1
+    },
+    {
+      "method": "getWaitingEntityInfo",
+      "key": "vmct_i18n_theoneprobe.probe.waiting",
+      "literal": "Waiting for server...",
+      "count": 1
+    },
+    {
+      "method": "renderHUDBlock",
+      "key": "vmct_i18n_theoneprobe.probe.progress_text",
+      "recipe": "Progress \u0001%",
+      "count": 1
+    },
+    {
+      "method": "renderHUDBlock",
+      "key": "vmct_i18n_theoneprobe.probe.progress",
+      "literal": "Progress ",
+      "count": 1
+    }
+  ],
+  "mcjty.theoneprobe.apiimpl.providers.DefaultProbeInfoProvider": [
+    {
+      "method": "showBrewingStandInfo",
+      "key": "vmct_i18n_theoneprobe.probe.fuel",
+      "literal": "Fuel: ",
+      "count": 1
+    },
+    {
+      "method": "showBrewingStandInfo",
+      "key": "vmct_i18n_theoneprobe.probe.time",
+      "literal": "Time: ",
+      "count": 1
+    },
+    {
+      "method": "showBrewingStandInfo",
+      "key": "vmct_i18n_theoneprobe.probe.ticks",
+      "recipe": "\u0001 ticks",
+      "count": 1
+    },
+    {
+      "method": "showNoteblockInfo",
+      "key": "vmct_i18n_theoneprobe.probe.note",
+      "literal": "Note: ",
+      "count": 1
+    },
+    {
+      "method": "showSkullInfo",
+      "key": "vmct_i18n_theoneprobe.probe.player",
+      "literal": "Player: ",
+      "count": 1
+    },
+    {
+      "method": "showRedstonePower",
+      "key": "vmct_i18n_theoneprobe.probe.power",
+      "literal": "Power: ",
+      "count": 1
+    },
+    {
+      "method": "showLeverSetting",
+      "key": "vmct_i18n_theoneprobe.probe.state",
+      "literal": "State: ",
+      "count": 1
+    },
+    {
+      "method": "showLeverSetting",
+      "key": "vmct_i18n_theoneprobe.probe.on",
+      "literal": "On",
+      "count": 1
+    },
+    {
+      "method": "showLeverSetting",
+      "key": "vmct_i18n_theoneprobe.probe.off",
+      "literal": "Off",
+      "count": 1
+    },
+    {
+      "method": "showLeverSetting",
+      "key": "vmct_i18n_theoneprobe.probe.mode",
+      "literal": "Mode: ",
+      "count": 1
+    },
+    {
+      "method": "showLeverSetting",
+      "key": "vmct_i18n_theoneprobe.probe.delay",
+      "literal": "Delay: ",
+      "count": 1
+    },
+    {
+      "method": "showLeverSetting",
+      "key": "vmct_i18n_theoneprobe.probe.ticks",
+      "recipe": "\u0001 ticks",
+      "count": 1
+    },
+    {
+      "method": "showLeverSetting",
+      "key": "vmct_i18n_theoneprobe.probe.locked",
+      "literal": "Locked",
+      "count": 1
+    },
+    {
+      "method": "addFluidInfo",
+      "key": "vmct_i18n_theoneprobe.probe.liquid",
+      "literal": "Liquid:",
+      "count": 1
+    },
+    {
+      "method": "showGrowthLevel",
+      "key": "vmct_i18n_theoneprobe.probe.grown",
+      "literal": "Fully grown",
+      "count": 1
+    },
+    {
+      "method": "showGrowthLevel",
+      "key": "vmct_i18n_theoneprobe.probe.growth",
+      "literal": "Growth: ",
+      "count": 1
+    },
+    {
+      "method": "lambda$showMobSpawnerInfo$0",
+      "key": "vmct_i18n_theoneprobe.probe.mob",
+      "literal": "Mob: ",
+      "count": 1
+    }
+  ],
+  "mcjty.theoneprobe.apiimpl.providers.DefaultProbeInfoEntityProvider": [
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.health",
+      "literal": "Health: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.growing",
+      "literal": "Growing time: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.seconds",
+      "recipe": "\u0001s",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.rotation",
+      "literal": "Rotation: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.empty",
+      "literal": "Empty",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.unknown_owner",
+      "literal": "Unknown owner",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.owner",
+      "literal": "Owned by: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.tameable",
+      "literal": "Tameable",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.jump_height",
+      "literal": "Jump height: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.speed",
+      "literal": "Speed: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.entity.collar",
+      "literal": "Collar: ",
+      "count": 1
+    }
+  ],
+  "mcjty.theoneprobe.apiimpl.providers.HarvestInfoTools": [
+    {
+      "method": "showHarvestLevel",
+      "key": "vmct_i18n_theoneprobe.harvest.tools",
+      "literal": "Tools: ",
+      "count": 2
+    },
+    {
+      "method": "showHarvestLevel",
+      "key": "vmct_i18n_theoneprobe.harvest.level",
+      "literal": "Level: ",
+      "count": 1
+    },
+    {
+      "method": "showCanBeHarvested",
+      "key": "vmct_i18n_theoneprobe.harvest.yes",
+      "literal": "Harvestable",
+      "count": 1
+    },
+    {
+      "method": "showCanBeHarvested",
+      "key": "vmct_i18n_theoneprobe.harvest.no",
+      "literal": "Not harvestable",
+      "count": 1
+    },
+    {
+      "method": "showHarvestInfo",
+      "key": "vmct_i18n_theoneprobe.harvest.no_tool",
+      "literal": "No tool",
+      "count": 3
+    },
+    {
+      "method": "showHarvestLevel",
+      "key": "vmct_i18n_theoneprobe.harvest.tool_level",
+      "recipe": "\u0001 (level \u0001)",
+      "count": 1
+    },
+    {
+      "method": "showHarvestInfo",
+      "key": "vmct_i18n_theoneprobe.harvest.tool_level",
+      "recipe": "\u0001 (level \u0001)",
+      "count": 1
+    }
+  ],
+  "mcjty.theoneprobe.apiimpl.providers.ChestInfoTools": [
+    {
+      "method": "showChestInfo",
+      "key": "vmct_i18n_theoneprobe.chest.loot_table",
+      "recipe": "Loot table: \u0001",
+      "count": 1
+    },
+    {
+      "method": "showChestInfo",
+      "key": "vmct_i18n_theoneprobe.chest.loot_pending",
+      "literal": "Loot hasn't resolved yet!",
+      "count": 1
+    }
+  ],
+  "mcjty.theoneprobe.network.PacketGetInfo": [
+    {
+      "method": "getProbeInfo",
+      "key": "vmct_i18n_theoneprobe.probe.error",
+      "literal": "Error: ",
+      "count": 2
+    },
+    {
+      "method": "getProbeInfo",
+      "key": "vmct_i18n_theoneprobe.probe.chunk_unloaded",
+      "literal": "Chunk not loaded!",
+      "count": 1
+    }
+  ],
+  "mcjty.theoneprobe.network.PacketGetEntityInfo": [
+    {
+      "method": "getProbeInfo",
+      "key": "vmct_i18n_theoneprobe.probe.error",
+      "literal": "Error: ",
+      "count": 1
+    }
+  ],
+  "mcjty.theoneprobe.apiimpl.providers.DebugProbeInfoProvider": [
+    {
+      "method": "showDebugInfo",
+      "key": "vmct_i18n_theoneprobe.debug.registry_name",
+      "literal": "Reg Name: ",
+      "count": 1
+    },
+    {
+      "method": "showDebugInfo",
+      "key": "vmct_i18n_theoneprobe.debug.unlocalized_name",
+      "literal": "Unlocname: ",
+      "count": 1
+    },
+    {
+      "method": "showDebugInfo",
+      "key": "vmct_i18n_theoneprobe.debug.class",
+      "literal": "Class: ",
+      "count": 1
+    },
+    {
+      "method": "showDebugInfo",
+      "key": "vmct_i18n_theoneprobe.debug.hardness",
+      "literal": "Hardness: ",
+      "count": 1
+    },
+    {
+      "method": "showDebugInfo",
+      "key": "vmct_i18n_theoneprobe.debug.weak_power",
+      "literal": "Power W: ",
+      "count": 1
+    },
+    {
+      "method": "showDebugInfo",
+      "key": "vmct_i18n_theoneprobe.debug.strong_power",
+      "literal": ", S: ",
+      "count": 1
+    },
+    {
+      "method": "showDebugInfo",
+      "key": "vmct_i18n_theoneprobe.debug.light",
+      "literal": "Light: ",
+      "count": 1
+    },
+    {
+      "method": "showDebugInfo",
+      "key": "vmct_i18n_theoneprobe.debug.block_entity",
+      "literal": "TE: ",
+      "count": 1
+    }
+  ],
+  "mcjty.theoneprobe.apiimpl.providers.DebugProbeInfoEntityProvider": [
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.debug.armor",
+      "literal": "Tot armor: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.debug.age",
+      "literal": "Age: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.debug.absorption",
+      "literal": "Absorption: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.debug.ai_speed",
+      "literal": "AI Move Speed: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.debug.revenge_timer",
+      "literal": "Revenge Timer: ",
+      "count": 1
+    },
+    {
+      "method": "addProbeEntityInfo",
+      "key": "vmct_i18n_theoneprobe.debug.growing_age",
+      "literal": "Growing Age: ",
+      "count": 1
+    }
+  ]
+}
