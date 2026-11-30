@@ -22,17 +22,23 @@ if __name__ == "__main__":
         entries = package.namelist()
         if len(set(entries)) != len(entries) or package.testzip() is not None:
             raise ValueError("Invalid patch ZIP.")
-        if any(name.startswith("META-INF/") or name in {"pack.mcmeta", "vmct-i18n-logo.png"}
+        if any(name.startswith("META-INF/") or name in {"LICENSE", "pack.mcmeta", "vmct-i18n-logo.png"}
                for name in entries):
             raise ValueError("A VMCT ZIP cannot contain Forge metadata.")
         if json.loads(package.read("compatibility.json")) != definition:
             raise ValueError("The ZIP declares different compatibility.")
-        fields = package.read("patch.properties").decode("ascii").splitlines()
+        if package.read(f"licenses/{target}.txt") != args.manifest.with_name("LICENSE").read_bytes():
+            raise ValueError("The ZIP is missing the source repository's license text.")
+        fields = package.read("patch.properties").decode("utf-8").splitlines()
         descriptor = dict(line.split("=", 1) for line in fields)
         patch_id = definition["patchId"]
         if (len(fields) != len(descriptor) or descriptor.get("format") != "1"
                 or descriptor.get("target") != target or descriptor.get("id") != patch_id):
             raise ValueError("Patch descriptor differs from the compatibility list.")
+        author = definition.get("author")
+        if (not isinstance(author, str) or not author.isprintable() or not author or author != author.strip()
+                or descriptor.get("author") != author.replace("\\", "\\\\")):
+            raise ValueError("The ZIP must declare the same nonempty, single-line author as compatibility.json.")
         mixins = descriptor.get("mixins", "")
         if mixins and any(not name.endswith(".json") or name not in entries for name in mixins.split(",")):
             raise ValueError("The ZIP is missing a declared Mixin configuration.")
