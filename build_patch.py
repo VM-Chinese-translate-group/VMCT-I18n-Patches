@@ -13,12 +13,10 @@ import tomllib
 from zipfile import ZIP_DEFLATED, ZipFile
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
 MOD = "vmct_i18n_patches"
 MTS_PREFIX = f"{MOD}.mts."
 MTS_PACKAGE = "top.vmct.i18npatches.mts"
 PACKAGE = f"{MTS_PACKAGE}.mixin"
-ASSETS = Path("kubejs/assets") / MOD / "lang"
 MIXINS = f"{MOD}.mts.mixins.json"
 MC_VERSION = "1.20.1-20230612.114412"
 PLACEHOLDER = re.compile(r"%(?:(\d+)\$)?s|%%")
@@ -230,11 +228,9 @@ def build(args):
         if f"Implementation-Version: {supported_mts}" not in manifest.splitlines():
             raise ValueError(f"Expected an MTS JAR with version {supported_mts}.")
 
-    catalogs = {
-        "en_us": ROOT / "Source" / ASSETS / "en_us.json",
-        "zh_cn": ROOT / "CNPack" / ASSETS / "zh_cn.json",
-    }
-    english, chinese = map(load_json, catalogs.values())
+    catalogs = [HERE / "src/main/resources/assets" / MOD / "lang" / name
+                for name in ("en_us.json", "zh_cn.json")]
+    english, chinese = map(load_json, catalogs)
     if english.keys() != chinese.keys():
         raise ValueError(f"Catalog keys differ: {sorted(english.keys() ^ chinese.keys())}")
     for key, value in english.items():
@@ -279,7 +275,7 @@ def build(args):
         if not path.is_file():
             raise FileNotFoundError(path)
 
-    destination = ROOT / "build/vmct-i18n"
+    destination = Path("build/vmct-i18n").resolve()
     destination.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=destination) as temporary:
         scratch = Path(temporary)
@@ -316,8 +312,6 @@ def build(args):
                     jar.writestr(path.relative_to(resources).as_posix(), path.read_bytes())
             for path in sorted(classes.rglob("*.class")):
                 jar.writestr(path.relative_to(classes).as_posix(), path.read_bytes())
-            for language, path in catalogs.items():
-                jar.writestr(f"assets/{MOD}/lang/{language}.json", path.read_bytes())
         staging.replace(output)
     print(f"Built {output} ({len(english)} English/Chinese entries)")
 
