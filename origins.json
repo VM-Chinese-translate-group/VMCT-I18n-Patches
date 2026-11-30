@@ -585,5 +585,77 @@
       "literal": "Growing Age: ",
       "count": 1
     }
+  ],
+  "mcjty.theoneprobe.config.Config": [
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.harvest.tool.axe",
+      "literal": "minecraft:mineable/axe=Axe",
+      "count": 1,
+      "configured_label": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.harvest.tool.pickaxe",
+      "literal": "minecraft:mineable/pickaxe=Pickaxe",
+      "count": 1,
+      "configured_label": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.harvest.tool.shovel",
+      "literal": "minecraft:mineable/shovel=Shovel",
+      "count": 1,
+      "configured_label": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.harvest.tool.hoe",
+      "literal": "minecraft:mineable/hoe=Hoe",
+      "count": 1,
+      "configured_label": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.harvest.tier.wood",
+      "literal": "forge:needs_wood_tool=Wood",
+      "count": 1,
+      "configured_label": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.harvest.tier.gold",
+      "literal": "forge:needs_gold_tool=Gold",
+      "count": 1,
+      "configured_label": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.harvest.tier.stone",
+      "literal": "minecraft:needs_stone_tool=Stone",
+      "count": 1,
+      "configured_label": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.harvest.tier.iron",
+      "literal": "minecraft:needs_iron_tool=Iron",
+      "count": 1,
+      "configured_label": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.harvest.tier.diamond",
+      "literal": "minecraft:needs_diamond_tool=Diamond",
+      "count": 1,
+      "configured_label": true
+    },
+    {
+      "method": "<clinit>",
+      "key": "vmct_i18n_theoneprobe.harvest.tier.netherite",
+      "literal": "forge:needs_netherite_tool=Netherite",
+      "count": 1,
+      "configured_label": true
+    }
   ]
 }

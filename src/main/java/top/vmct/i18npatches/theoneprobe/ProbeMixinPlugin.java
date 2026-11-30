@@ -10,6 +10,7 @@ import java.util.Objects;
 import java.util.Set;
 
 import com.google.gson.Gson;
+import com.google.gson.annotations.SerializedName;
 import com.google.gson.reflect.TypeToken;
 import org.objectweb.asm.Opcodes;
 import org.objectweb.asm.Type;
@@ -30,7 +31,7 @@ public final class ProbeMixinPlugin implements IMixinConfigPlugin {
     private static final Map<String, List<Site>> SITES = readSites();
 
     private record Site(String method, String key, String literal, String recipe, int count, Integer ordinal,
-                        boolean deferred) {
+                        boolean deferred, @SerializedName("configured_label") boolean configuredLabel) {
         boolean matches(AbstractInsnNode instruction) {
             if (instruction instanceof LdcInsnNode constant) {
                 return literal != null && literal.equals(constant.cst);
@@ -92,8 +93,8 @@ public final class ProbeMixinPlugin implements IMixinConfigPlugin {
                 throw new IllegalStateException(className + '#' + site.method + " / " + site.key
                         + ": expected " + site.count + " instructions, found " + found.size());
             }
-            // Preset labels are translated at the render call so the static list follows language changes.
-            if (site.deferred) {
+            // Preset and configured labels are looked up when they are shown.
+            if (site.deferred || site.configuredLabel) {
                 continue;
             }
             if (site.ordinal == null) {

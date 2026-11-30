@@ -83,5 +83,15 @@
   "vmct_i18n_theoneprobe.debug.ai_speed": "AI Move Speed: ",
   "vmct_i18n_theoneprobe.debug.revenge_timer": "Revenge Timer: ",
   "vmct_i18n_theoneprobe.debug.growing_age": "Growing Age: ",
-  "vmct_i18n_theoneprobe.note.required_optional": "required in order to see the tooltip"
+  "vmct_i18n_theoneprobe.note.required_optional": "required in order to see the tooltip",
+  "vmct_i18n_theoneprobe.harvest.tool.axe": "Axe",
+  "vmct_i18n_theoneprobe.harvest.tool.pickaxe": "Pickaxe",
+  "vmct_i18n_theoneprobe.harvest.tool.shovel": "Shovel",
+  "vmct_i18n_theoneprobe.harvest.tool.hoe": "Hoe",
+  "vmct_i18n_theoneprobe.harvest.tier.wood": "Wood",
+  "vmct_i18n_theoneprobe.harvest.tier.gold": "Gold",
+  "vmct_i18n_theoneprobe.harvest.tier.stone": "Stone",
+  "vmct_i18n_theoneprobe.harvest.tier.iron": "Iron",
+  "vmct_i18n_theoneprobe.harvest.tier.diamond": "Diamond",
+  "vmct_i18n_theoneprobe.harvest.tier.netherite": "Netherite"
 }

@@ -83,5 +83,15 @@
   "vmct_i18n_theoneprobe.debug.ai_speed": "AI 移动速度：",
   "vmct_i18n_theoneprobe.debug.revenge_timer": "复仇计时：",
   "vmct_i18n_theoneprobe.debug.growing_age": "成长年龄：",
-  "vmct_i18n_theoneprobe.note.required_optional": "也会显示提示框。"
+  "vmct_i18n_theoneprobe.note.required_optional": "也会显示提示框。",
+  "vmct_i18n_theoneprobe.harvest.tool.axe": "斧",
+  "vmct_i18n_theoneprobe.harvest.tool.pickaxe": "镐",
+  "vmct_i18n_theoneprobe.harvest.tool.shovel": "锹",
+  "vmct_i18n_theoneprobe.harvest.tool.hoe": "锄",
+  "vmct_i18n_theoneprobe.harvest.tier.wood": "木质",
+  "vmct_i18n_theoneprobe.harvest.tier.gold": "金质",
+  "vmct_i18n_theoneprobe.harvest.tier.stone": "石质",
+  "vmct_i18n_theoneprobe.harvest.tier.iron": "铁质",
+  "vmct_i18n_theoneprobe.harvest.tier.diamond": "钻石",
+  "vmct_i18n_theoneprobe.harvest.tier.netherite": "下界合金"
 }

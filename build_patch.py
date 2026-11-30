@@ -54,7 +54,7 @@ def validate_catalogs(origins, en, zh):
         if not key.startswith(MOD + ".") or not isinstance(english, str) or not isinstance(chinese, str):
             raise ValueError(f"Invalid language entry {key}")
         if "literal" in site:
-            expected = site["literal"]
+            expected = site["literal"].split("=", 1)[1] if site.get("configured_label") else site["literal"]
         else:
             expected = site["recipe"].replace("%", "%%").replace("\u0001", "%s")
             if "%" in FORMAT.sub("", chinese):
@@ -63,11 +63,15 @@ def validate_catalogs(origins, en, zh):
             raise ValueError(f"Language or placeholders differ from the audited source for {key}")
 
 
-def generate_mixins(origins, output):
+def generate_mixins(origins, output, handwritten):
     names = []
     for target, sites in origins.items():
+        if all(site.get("configured_label") for site in sites):
+            continue
         name = target.rsplit(".", 1)[-1] + "Mixin"
         names.append(name)
+        if name in handwritten:
+            continue
         deferred = [site for site in sites if site.get("deferred")]
         imports = ""
         body = ""
@@ -109,6 +113,42 @@ abstract class {name} {{{body}}}
         "plugin": PACKAGE + ".ProbeMixinPlugin",
         "client": names,
     }
+
+
+def generate_configured_labels(origins, output):
+    labels = [
+        (*site["literal"].split("=", 1), site["key"])
+        for sites in origins.values() for site in sites if site.get("configured_label")
+    ]
+    if len({tag for tag, _, _ in labels}) != len(labels):
+        raise ValueError("Duplicate harvest tag in configured labels.")
+    rows = ",\n".join(
+        f"        Map.entry({json.dumps(tag)}, new Label({json.dumps(original)}, {json.dumps(key)}))"
+        for tag, original, key in labels
+    )
+    (output / "HarvestLabels.java").write_text(
+        f"""package {PACKAGE};
+
+import java.util.Map;
+
+public final class HarvestLabels {{
+    private record Label(String original, String key) {{}}
+
+    private static final Map<String, Label> LABELS = Map.ofEntries(
+{rows}
+    );
+
+    private HarvestLabels() {{}}
+
+    public static String translate(String tag, String configured) {{
+        Label label = LABELS.get(tag);
+        return label != null && label.original.equals(configured)
+                ? Texts.literal(label.key, configured) : configured;
+    }}
+}}
+""",
+        encoding="utf-8",
+    )
 
 
 def build(args):
@@ -155,7 +195,9 @@ def build(args):
         validation = work / "validation"
         generated = work / "generated"
         generated.mkdir()
-        mixins = generate_mixins(origins, generated)
+        handwritten = {path.stem for path in (src / "java").rglob("*Mixin.java")}
+        mixins = generate_mixins(origins, generated, handwritten)
+        generate_configured_labels(origins, generated)
         sources = sorted((src / "java").rglob("*.java")) + sorted(generated.glob("*.java"))
         compiler = [javac, "--release", "17", "-proc:none", "-encoding", "UTF-8", "-cp"]
         cp = os.pathsep.join(map(str, classpath))
