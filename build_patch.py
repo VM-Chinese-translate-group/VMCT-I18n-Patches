@@ -12,7 +12,6 @@ import tomllib
 from zipfile import ZIP_DEFLATED, ZipFile
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[3]
 MOD = "vmct_i18n_openpartiesandclaims"
 PACKAGE = "top.vmct.i18npatches.openpartiesandclaims"
 MIXINS = MOD + ".mixins.json"
@@ -147,12 +146,9 @@ def build(args):
     origins = read_json(HERE / "origins.json")
     if sha256(target.read_bytes()).hexdigest() != origins["targetSha256"]:
         raise ValueError("Expected the audited Open Parties and Claims Forge 1.20.1-0.33.0 release JAR.")
-    assets = Path("kubejs/assets") / MOD / "lang"
-    catalogs = {
-        "en_us": ROOT / "Source" / assets / "en_us.json",
-        "zh_cn": ROOT / "CNPack" / assets / "zh_cn.json",
-    }
-    english, chinese = map(read_json, catalogs.values())
+    catalogs = [HERE / "src/main/resources/assets" / MOD / "lang" / name
+                for name in ("en_us.json", "zh_cn.json")]
+    english, chinese = map(read_json, catalogs)
     validate_catalogs(origins, english, chinese)
     with ZipFile(target) as upstream:
         default_language = json.loads(upstream.read("assets/openpartiesandclaims/lang/en_us.json"))
@@ -179,10 +175,9 @@ def build(args):
 
     src = HERE / "src/main"
     resources = src / "resources"
-    logo = HERE.parents[1] / "src/main/resources/vmct-i18n-logo.png"
     metadata = tomllib.loads((resources / "META-INF/mods.toml").read_text(encoding="utf-8"))
     version = metadata["mods"][0]["version"]
-    destination = ROOT / "build/vmct-i18n"
+    destination = Path("build/vmct-i18n").resolve()
     destination.mkdir(parents=True, exist_ok=True)
     output = destination / f"vmct-i18n-openpartiesandclaims-{version}.jar"
     with tempfile.TemporaryDirectory(dir=destination) as temporary:
@@ -222,9 +217,6 @@ def build(args):
                 for path in sorted(folder.rglob("*")):
                     if path.is_file():
                         jar.writestr(path.relative_to(folder).as_posix(), path.read_bytes())
-            jar.writestr(logo.name, logo.read_bytes())
-            for language, path in catalogs.items():
-                jar.writestr(f"assets/{MOD}/lang/{language}.json", path.read_bytes())
         staging.replace(output)
     print(f"Built {output} ({len(english)} translation keys)")
 

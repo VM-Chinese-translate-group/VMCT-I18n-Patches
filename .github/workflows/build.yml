@@ -50,25 +50,22 @@ jobs:
           case "$target" in
             mts)
               aliyun oss cp oss://vmct-i18n-build-inputs/mts/forge-1.20.1-25.0.0.jar .input/mts.jar \
-                --endpoint oss-cn-beijing.aliyuncs.com
+                --region cn-beijing --endpoint oss-cn-beijing.aliyuncs.com
               echo "bad08b8ddddfd2611ddaed5917b4049a55c040f93b3ab482c55b6e1a808ddc21  .input/mts.jar" | sha256sum -c -
-              builder=tools/vmct-i18n/build_patch.py
               ;;
             theoneprobe)
               curl -fL --retry 2 https://edge.forgecdn.net/files/9523/565/theoneprobe-1.20.1-10.0.5.jar -o .input/theoneprobe.jar
-              builder=tools/vmct-i18n/patches/theoneprobe/build_patch.py
               ;;
             openpartiesandclaims)
               curl -fL --retry 2 https://cdn.modrinth.com/data/gF3BGWvG/versions/Ec8wDd9H/open-parties-and-claims-forge-1.20.1-0.33.0.jar \
                 -o .input/openpartiesandclaims.jar
-              builder=tools/vmct-i18n/patches/openpartiesandclaims/build_patch.py
               ;;
             *)
               echo "Set the upstream resource and build command for $target." >&2
               exit 1
               ;;
           esac
-          python3 "$builder" "--$target" ".input/$target.jar" --libraries .forge/libraries --java-home "$JAVA_HOME"
+          python3 build_patch.py "--$target" ".input/$target.jar" --libraries .forge/libraries --java-home "$JAVA_HOME"
           python3 stage_patch.py compatibility.json build/vmct-i18n/*.jar dist "$GITHUB_SHA"
       - uses: actions/upload-artifact@v4
         with:
