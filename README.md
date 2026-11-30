@@ -1,15 +1,21 @@
-# VMCT-I18n Patches
+# Open Parties and Claims 本地化补丁
 
-此仓库维护 [VM汉化组本地化补丁](https://github.com/VM-Chinese-translate-group/VMCT-I18n) 的独立补丁。每个目标模组有一个分支和独立 JAR。分支中的 `compatibility.json` 列出该补丁适用的所有目标版本、Minecraft 和加载器版本、运行端。
+为部分设置界面、领地提示和命令反馈补充语言支持。默认的领地边界提示 `Wilderness` 在简体中文下显示为「荒野」，玩家自定义领地名、样式和颜色按原样显示。
 
-| 分支 | 目标模组 | 目标版本 | 运行端 |
+## 兼容版本
+
+| Minecraft | Forge | Open Parties and Claims | 运行端 |
 | --- | --- | --- | --- |
-| [mts](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/mts) | 沉浸载具（Immersive Vehicles） | 25.0.0 | 客户端和服务端 |
-| [theoneprobe](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/theoneprobe) | The One Probe | 10.0.5 | 客户端 |
-| [openpartiesandclaims](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/openpartiesandclaims) | Open Parties and Claims | 0.33.0 | 客户端和服务端 |
+| 1.20.1 | 47.4.10 | 0.33.0 | 客户端和服务端 |
 
-## 维护补丁
+入口根据[兼容清单](compatibility.json)匹配。服务端补丁会让对应消息保留语言键和英文回退。客户端收到仍带有原版荒野语言键的提示时，可以单独完成翻译。
 
-到对应分支查看构建说明、英文来源表和语言资源。新增上游版本时，请核对注入点，记录文本或贴图出处，并说明实际验证的界面。推荐复用已有语言键，方便资源包更新译文。
+## 构建和维护
 
-分支更新后，GitHub Actions 构建并发布补丁 JAR，再更新 [元数据仓库](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Metadata) 的兼容数据。一般安装只需入口模组，由入口自动选择补丁。也可以在本仓库的 Releases 下载独立 JAR。
+从仓库根目录执行，需要 Python 3.11 或更新版本、JDK 17 和已安装的 Forge 客户端依赖。
+
+```powershell
+python tools/vmct-i18n/patches/openpartiesandclaims/build_patch.py --openpartiesandclaims $claimsJar --libraries $minecraftLibraries --java-home $jdk17
+```
+
+英文和简体中文使用标准 Minecraft 语言文件，键位于 `assets/vmct_i18n_openpartiesandclaims/lang/`。[来源索引](tools/vmct-i18n/patches/openpartiesandclaims/origins.json)记录各注入点和上游文本。

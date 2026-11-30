@@ -1,0 +1,14 @@
+{
+  "vmct_i18n_openpartiesandclaims.screen.claim_config_shortcut": "设置",
+  "vmct_i18n_openpartiesandclaims.text.unavailable": "无",
+  "vmct_i18n_openpartiesandclaims.connection.version_mismatch": "服务器和客户端的 Open Parties and Claims 版本不兼容！",
+  "vmct_i18n_openpartiesandclaims.command.about_header": "===== 开放队伍与领地",
+  "vmct_i18n_openpartiesandclaims.rank.member": "成员",
+  "vmct_i18n_openpartiesandclaims.rank.claimer": "领地管理者",
+  "vmct_i18n_openpartiesandclaims.rank.moderator": "协管员",
+  "vmct_i18n_openpartiesandclaims.rank.admin": "管理员",
+  "vmct_i18n_openpartiesandclaims.rank.owner": "队长",
+  "vmct_i18n_openpartiesandclaims.controls.category": "开放队伍与领地",
+  "gui.xaero_pac_title_wilderness": "荒野",
+  "gui.xaero.claims_welcome_message_format": "%2$s %1$s %2$s"
+}
