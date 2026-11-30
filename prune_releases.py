@@ -1,11 +1,13 @@
 """Keep the three newest published releases for each VMCT patch target."""
 
 import argparse
-from base64 import b64decode
 from collections import defaultdict
 import json
 import os
+from pathlib import Path
 import re
+import subprocess
+import tempfile
 from urllib.request import Request, urlopen
 
 
@@ -27,20 +29,24 @@ def api(path, token=None, method="GET"):
 
 
 def referenced_tags():
-    entries = api(f"repos/{METADATA}/contents/mods?ref=main")
-    paths = [item for item in entries if item["type"] == "file" and item["name"].endswith(".json")]
     tags = set()
-    for item in paths:
-        blob = api(f"repos/{METADATA}/git/blobs/{item['sha']}")
-        rows = json.loads(b64decode(blob["content"]))
-        if not isinstance(rows, list):
-            raise ValueError(f"Invalid metadata file {item['name']}")
-        for row in rows:
-            tag = row["tag"]
-            match = PATCH_TAG.fullmatch(tag)
-            if not match or match[1] + ".json" != item["name"] or row["target"] != match[1]:
-                raise ValueError(f"Invalid patch release reference in {item['name']}")
-            tags.add(tag)
+    # Read a single main-branch snapshot without consuming the runner's anonymous REST quota.
+    with tempfile.TemporaryDirectory(prefix="vmct-metadata-") as checkout:
+        subprocess.run(
+            ["git", "clone", "--quiet", "--depth=1", "--branch", "main",
+             f"https://github.com/{METADATA}.git", checkout],
+            env={**os.environ, "GIT_TERMINAL_PROMPT": "0"}, check=True, timeout=45,
+        )
+        for path in (Path(checkout) / "mods").glob("*.json"):
+            rows = json.loads(path.read_text(encoding="utf-8"))
+            if not isinstance(rows, list):
+                raise ValueError(f"Invalid metadata file {path.name}")
+            for row in rows:
+                tag = row["tag"]
+                match = PATCH_TAG.fullmatch(tag)
+                if not match or match[1] != path.stem or row["target"] != match[1]:
+                    raise ValueError(f"Invalid patch release reference in {path.name}")
+                tags.add(tag)
     if not tags:
         raise ValueError("No patch references found in the metadata repository")
     return tags
