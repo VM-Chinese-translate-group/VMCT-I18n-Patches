@@ -1,0 +1,2277 @@
+{
+  "dynamic": {
+    "vmct_i18n_patches.mts.config.arcademode": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#arcadeMode",
+    "vmct_i18n_patches.mts.config.arcademode.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#arcadeMode",
+    "vmct_i18n_patches.mts.config.autostarteng": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#autostartEng",
+    "vmct_i18n_patches.mts.config.autostarteng.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#autostartEng",
+    "vmct_i18n_patches.mts.config.autotrnsignals": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#autoTrnSignals",
+    "vmct_i18n_patches.mts.config.autotrnsignals.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#autoTrnSignals",
+    "vmct_i18n_patches.mts.config.blendedlights": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#blendedLights",
+    "vmct_i18n_patches.mts.config.blendedlights.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#blendedLights",
+    "vmct_i18n_patches.mts.config.brightlights": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#brightLights",
+    "vmct_i18n_patches.mts.config.brightlights.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#brightLights",
+    "vmct_i18n_patches.mts.config.classicjystk": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#classicJystk",
+    "vmct_i18n_patches.mts.config.classicjystk.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#classicJystk",
+    "vmct_i18n_patches.mts.config.cullingwarn": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#cullingWarn",
+    "vmct_i18n_patches.mts.config.cullingwarn.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#cullingWarn",
+    "vmct_i18n_patches.mts.config.custominventorytabs": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#customInventoryTabs",
+    "vmct_i18n_patches.mts.config.custominventorytabs.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#customInventoryTabs",
+    "vmct_i18n_patches.mts.config.dynamiclights": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#dynamicLights",
+    "vmct_i18n_patches.mts.config.dynamiclights.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#dynamicLights",
+    "vmct_i18n_patches.mts.config.dynl_maxlights": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#DynL_MaxLights",
+    "vmct_i18n_patches.mts.config.dynl_maxlights.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#DynL_MaxLights",
+    "vmct_i18n_patches.mts.config.dynl_shaderfb": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#DynL_ShaderFB",
+    "vmct_i18n_patches.mts.config.dynl_shaderfb.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#DynL_ShaderFB",
+    "vmct_i18n_patches.mts.config.dynl_shadows": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#DynL_shadows",
+    "vmct_i18n_patches.mts.config.dynl_shadows.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#DynL_shadows",
+    "vmct_i18n_patches.mts.config.freecam_3p": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#freecam_3P",
+    "vmct_i18n_patches.mts.config.freecam_3p.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#freecam_3P",
+    "vmct_i18n_patches.mts.config.fullhud_1p": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#fullHUD_1P",
+    "vmct_i18n_patches.mts.config.fullhud_1p.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#fullHUD_1P",
+    "vmct_i18n_patches.mts.config.fullhud_3p": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#fullHUD_3P",
+    "vmct_i18n_patches.mts.config.fullhud_3p.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#fullHUD_3P",
+    "vmct_i18n_patches.mts.config.guncrosshair": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#gunCrosshair",
+    "vmct_i18n_patches.mts.config.guncrosshair.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#gunCrosshair",
+    "vmct_i18n_patches.mts.config.halfthrottle": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#halfThrottle",
+    "vmct_i18n_patches.mts.config.halfthrottle.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#halfThrottle",
+    "vmct_i18n_patches.mts.config.heliautolevel": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#heliAutoLevel",
+    "vmct_i18n_patches.mts.config.heliautolevel.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#heliAutoLevel",
+    "vmct_i18n_patches.mts.config.innerwindows": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#innerWindows",
+    "vmct_i18n_patches.mts.config.innerwindows.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#innerWindows",
+    "vmct_i18n_patches.mts.config.kboverride": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#kbOverride",
+    "vmct_i18n_patches.mts.config.kboverride.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#kbOverride",
+    "vmct_i18n_patches.mts.config.lightstransp": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#lightsTransp",
+    "vmct_i18n_patches.mts.config.lightstransp.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#lightsTransp",
+    "vmct_i18n_patches.mts.config.mouseyoke": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#mouseYoke",
+    "vmct_i18n_patches.mts.config.mouseyoke.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#mouseYoke",
+    "vmct_i18n_patches.mts.config.north360": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#north360",
+    "vmct_i18n_patches.mts.config.north360.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#north360",
+    "vmct_i18n_patches.mts.config.playertweaks": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#playerTweaks",
+    "vmct_i18n_patches.mts.config.playertweaks.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#playerTweaks",
+    "vmct_i18n_patches.mts.config.renderbeams": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#renderBeams",
+    "vmct_i18n_patches.mts.config.renderbeams.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#renderBeams",
+    "vmct_i18n_patches.mts.config.renderflares": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#renderFlares",
+    "vmct_i18n_patches.mts.config.renderflares.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#renderFlares",
+    "vmct_i18n_patches.mts.config.renderhud_1p": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#renderHUD_1P",
+    "vmct_i18n_patches.mts.config.renderhud_1p.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#renderHUD_1P",
+    "vmct_i18n_patches.mts.config.renderhud_3p": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#renderHUD_3P",
+    "vmct_i18n_patches.mts.config.renderhud_3p.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#renderHUD_3P",
+    "vmct_i18n_patches.mts.config.renderwindows": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#renderWindows",
+    "vmct_i18n_patches.mts.config.renderwindows.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#renderWindows",
+    "vmct_i18n_patches.mts.config.showdefaultaircraftcontrolsmessageeverytime": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#showDefaultAircraftControlsMessageEveryTime",
+    "vmct_i18n_patches.mts.config.showdefaultaircraftcontrolsmessageeverytime.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#showDefaultAircraftControlsMessageEveryTime",
+    "vmct_i18n_patches.mts.config.showhovertxt": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#showHoverTxt",
+    "vmct_i18n_patches.mts.config.showhovertxt.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#showHoverTxt",
+    "vmct_i18n_patches.mts.config.showtutorial": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#showTutorial",
+    "vmct_i18n_patches.mts.config.showtutorial.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#showTutorial",
+    "vmct_i18n_patches.mts.config.simplethrottle": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#simpleThrottle",
+    "vmct_i18n_patches.mts.config.simplethrottle.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#simpleThrottle",
+    "vmct_i18n_patches.mts.config.transphud_1p": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#transpHUD_1P",
+    "vmct_i18n_patches.mts.config.transphud_1p.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#transpHUD_1P",
+    "vmct_i18n_patches.mts.config.transphud_3p": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#transpHUD_3P",
+    "vmct_i18n_patches.mts.config.transphud_3p.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONRenderingSettings#transpHUD_3P",
+    "vmct_i18n_patches.mts.config.useshifter": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#useShifter",
+    "vmct_i18n_patches.mts.config.useshifter.tooltip": "minecrafttransportsimulator.jsondefs.JSONConfigClient$JSONControlSettings#useShifter",
+    "vmct_i18n_patches.mts.config.value.false": "minecrafttransportsimulator.guis.instances.GUIConfig$30#onClicked",
+    "vmct_i18n_patches.mts.config.value.true": "minecrafttransportsimulator.guis.instances.GUIConfig$30#onClicked",
+    "vmct_i18n_patches.mts.death.bullet.null": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.bullet.player": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.crash.null": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.crash.player": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.explosion.null": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.explosion.player": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.hitbox.null": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.hitbox.player": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.jet_exhaust.null": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.jet_exhaust.player": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.jet_intake.null": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.jet_intake.player": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.propeller.null": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.propeller.player": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.wheel.null": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.death.wheel.player": "minecrafttransportsimulator.systems.LanguageSystem; mcinterface1201.WrapperEntity$1#m_6157_",
+    "vmct_i18n_patches.mts.debug.apply_after_missing_object": "minecrafttransportsimulator.baseclasses.AnimationSwitchbox#notifyInvalidApplyAfter",
+    "vmct_i18n_patches.mts.debug.apply_after_no_animations": "minecrafttransportsimulator.baseclasses.AnimationSwitchbox#notifyInvalidApplyAfter",
+    "vmct_i18n_patches.mts.debug.bullet_armor": "minecrafttransportsimulator.entities.components.AEntityF_Multipart",
+    "vmct_i18n_patches.mts.debug.bullet_armor_exceeded": "minecrafttransportsimulator.entities.components.AEntityF_Multipart",
+    "vmct_i18n_patches.mts.debug.bullet_burst": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_explosion": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_health": "minecrafttransportsimulator.entities.components.AEntityF_Multipart",
+    "vmct_i18n_patches.mts.debug.bullet_hit_block": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_hit_entity": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_hitbox": "minecrafttransportsimulator.entities.components.AEntityF_Multipart",
+    "vmct_i18n_patches.mts.debug.bullet_lock_engine": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_lock_entity": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_outside_world": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_proximity_block": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_proximity_entity": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_proximity_target": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_proximity_vehicle": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.bullet_timeout": "minecrafttransportsimulator.entities.instances.EntityBullet",
+    "vmct_i18n_patches.mts.debug.default_fuel": "minecrafttransportsimulator.entities.instances.AEntityVehicleE_Powered",
+    "vmct_i18n_patches.mts.debug.default_instrument_missing": "minecrafttransportsimulator.entities.components.AEntityE_Interactable",
+    "vmct_i18n_patches.mts.debug.default_instrument_syntax": "minecrafttransportsimulator.entities.components.AEntityE_Interactable",
+    "vmct_i18n_patches.mts.debug.default_part_missing": "minecrafttransportsimulator.entities.components.AEntityF_Multipart",
+    "vmct_i18n_patches.mts.debug.default_part_syntax": "minecrafttransportsimulator.entities.components.AEntityF_Multipart",
+    "vmct_i18n_patches.mts.debug.vehicle_location": "minecrafttransportsimulator.items.instances.ItemItem",
+    "vmct_i18n_patches.mts.debug.vehicles_stopped": "minecrafttransportsimulator.items.instances.ItemItem",
+    "vmct_i18n_patches.mts.editor.confirm_again": "minecrafttransportsimulator.packloading.JSONParser#exportAllJSONs",
+    "vmct_i18n_patches.mts.editor.confirm_export": "minecrafttransportsimulator.packloading.JSONParser#exportAllJSONs",
+    "vmct_i18n_patches.mts.editor.dev_folder_create": "minecrafttransportsimulator.packloading.JSONParser#exportAllJSONs",
+    "vmct_i18n_patches.mts.editor.dev_folder_missing": "minecrafttransportsimulator.packloading.JSONParser#importAllJSONs",
+    "vmct_i18n_patches.mts.editor.export_dir": "minecrafttransportsimulator.packloading.JSONParser#exportAllJSONs",
+    "vmct_i18n_patches.mts.editor.export_finished": "minecrafttransportsimulator.packloading.JSONParser#exportAllJSONs",
+    "vmct_i18n_patches.mts.editor.exported_pack": "minecrafttransportsimulator.packloading.JSONParser#exportAllJSONs",
+    "vmct_i18n_patches.mts.editor.import_dir": "minecrafttransportsimulator.packloading.JSONParser#importAllJSONs",
+    "vmct_i18n_patches.mts.editor.import_failed": "minecrafttransportsimulator.packloading.JSONParser#importJSON",
+    "vmct_i18n_patches.mts.editor.import_finished": "minecrafttransportsimulator.packloading.JSONParser#importAllJSONs",
+    "vmct_i18n_patches.mts.editor.import_no_errors": "minecrafttransportsimulator.packloading.JSONParser#importAllJSONs",
+    "vmct_i18n_patches.mts.editor.imported_file": "minecrafttransportsimulator.packloading.JSONParser#importJSON",
+    "vmct_i18n_patches.mts.editor.missing_timestamp": "minecrafttransportsimulator.packloading.JSONParser#importAllJSONs",
+    "vmct_i18n_patches.mts.editor.pack_folder_create": "minecrafttransportsimulator.packloading.JSONParser#exportAllJSONs",
+    "vmct_i18n_patches.mts.editor.read_timestamp": "minecrafttransportsimulator.packloading.JSONParser#importAllJSONs",
+    "vmct_i18n_patches.mts.editor.reexport": "minecrafttransportsimulator.packloading.JSONParser#importAllJSONs",
+    "vmct_i18n_patches.mts.editor.save_definition": "minecrafttransportsimulator.packloading.JSONParser#exportAllJSONs",
+    "vmct_i18n_patches.mts.editor.save_timestamp": "minecrafttransportsimulator.packloading.JSONParser#exportAllJSONs",
+    "vmct_i18n_patches.mts.editor.unsupported_type": "minecrafttransportsimulator.packloading.JSONParser#importJSON",
+    "vmct_i18n_patches.mts.editor.write_protected": "minecrafttransportsimulator.packloading.JSONParser#exportAllJSONs",
+    "vmct_i18n_patches.mts.forge.joystick.axis": "mcinterface1201.InterfaceInput#getJoystickComponentName",
+    "vmct_i18n_patches.mts.forge.joystick.button": "mcinterface1201.InterfaceInput#getJoystickComponentName",
+    "vmct_i18n_patches.mts.forge.joystick.hat": "mcinterface1201.InterfaceInput#getJoystickComponentName",
+    "vmct_i18n_patches.mts.forge.keys.category": "mcinterface1201.InterfaceInput#initConfigKey",
+    "vmct_i18n_patches.mts.forge.keys.config": "mcinterface1201.InterfaceInput#initConfigKey",
+    "vmct_i18n_patches.mts.forge.keys.import": "mcinterface1201.InterfaceInput#initConfigKey",
+    "vmct_i18n_patches.mts.gui.beacon.bearing": "minecrafttransportsimulator.blocks.tileentities.instances.TileEntityBeacon",
+    "vmct_i18n_patches.mts.gui.beacon.glide_slope": "minecrafttransportsimulator.blocks.tileentities.instances.TileEntityBeacon",
+    "vmct_i18n_patches.mts.gui.beacon.name": "minecrafttransportsimulator.blocks.tileentities.instances.TileEntityBeacon",
+    "vmct_i18n_patches.mts.gui.controls.mouse_left": "mcinterface1201.InterfaceInput#getNameForMouseButton",
+    "vmct_i18n_patches.mts.gui.controls.mouse_middle": "mcinterface1201.InterfaceInput#getNameForMouseButton",
+    "vmct_i18n_patches.mts.gui.controls.mouse_numbered": "mcinterface1201.InterfaceInput#getNameForMouseButton",
+    "vmct_i18n_patches.mts.gui.controls.mouse_right": "mcinterface1201.InterfaceInput#getNameForMouseButton",
+    "vmct_i18n_patches.mts.gui.signal.direction.east": "minecrafttransportsimulator.guis.instances.GUISignalController",
+    "vmct_i18n_patches.mts.gui.signal.direction.north": "minecrafttransportsimulator.guis.instances.GUISignalController",
+    "vmct_i18n_patches.mts.gui.signal.direction.northeast": "minecrafttransportsimulator.guis.instances.GUISignalController",
+    "vmct_i18n_patches.mts.gui.signal.direction.northwest": "minecrafttransportsimulator.guis.instances.GUISignalController",
+    "vmct_i18n_patches.mts.gui.signal.direction.south": "minecrafttransportsimulator.guis.instances.GUISignalController",
+    "vmct_i18n_patches.mts.gui.signal.direction.southeast": "minecrafttransportsimulator.guis.instances.GUISignalController",
+    "vmct_i18n_patches.mts.gui.signal.direction.southwest": "minecrafttransportsimulator.guis.instances.GUISignalController",
+    "vmct_i18n_patches.mts.gui.signal.direction.west": "minecrafttransportsimulator.guis.instances.GUISignalController",
+    "vmct_i18n_patches.mts.hud.health": "minecrafttransportsimulator.guis.instances.GUIHUD#setStates",
+    "vmct_i18n_patches.mts.overlay.active_gun": "minecrafttransportsimulator.guis.instances.GUIOverlay#setStates",
+    "vmct_i18n_patches.mts.overlay.ammo_count_separator": "minecrafttransportsimulator.entities.instances.PartGun#getBulletText",
+    "vmct_i18n_patches.mts.overlay.ammo_empty": "minecrafttransportsimulator.entities.instances.PartGun#getBulletText",
+    "vmct_i18n_patches.mts.overlay.gun": "minecrafttransportsimulator.guis.instances.GUIOverlay#setStates",
+    "vmct_i18n_patches.mts.overlay.loaded": "minecrafttransportsimulator.guis.instances.GUIOverlay#setStates",
+    "vmct_i18n_patches.mts.overlay.no_gun": "minecrafttransportsimulator.guis.instances.GUIOverlay#setStates",
+    "vmct_i18n_patches.mts.overlay.tank_empty": "minecrafttransportsimulator.guis.instances.GUIOverlay#setStates",
+    "vmct_i18n_patches.mts.overlay.tank_fluid": "minecrafttransportsimulator.guis.instances.GUIOverlay#setStates",
+    "vmct_i18n_patches.mts.pack.belroftmotors.connection.BOAT": [
+      "assets/belroftmotors/jsondefs/vehicles/boat_trailer.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.connection.Boat": [
+      "assets/belroftmotors/jsondefs/vehicles/corallum.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/corallum_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/starfish.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.connection.Flatbed": [
+      "assets/belroftmotors/jsondefs/vehicles/trailer_cars.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.connection.Flatbed_1": [
+      "assets/belroftmotors/jsondefs/vehicles/trailer_cars.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.connection.Flatbed_Front": [
+      "assets/belroftmotors/jsondefs/vehicles/trailer_trucks.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.connection.Flatbed_Rear": [
+      "assets/belroftmotors/jsondefs/vehicles/trailer_trucks.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.connection.HOOKUP": [
+      "assets/belroftmotors/jsondefs/vehicles/adventure.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/adventure_ambulance.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/adventure_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/brotchen.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/bullfrog.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/citadel.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/conquest.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/conquest_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/cosmos.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_fire_chief.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/fisker_type_a.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/fisker_type_b.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/galore.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/harpy.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/horizon.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_fire_chief.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/nugget.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/nugget_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/paragon.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/silver.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/sunset.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/voyager.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.connection.Lift": [
+      "assets/belroftmotors/jsondefs/vehicles/adventure.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/adventure_ambulance.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/adventure_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/brotchen.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/bullfrog.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/citadel.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/conquest.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/conquest_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/cosmos.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_fire_chief.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/fisker_type_a.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/fisker_type_b.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/galore.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/harpy.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/horizon.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_fire_chief.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/nugget.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/nugget_police.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/paragon.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/sunset.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/voyager.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.connection.Trailer": [
+      "assets/belroftmotors/jsondefs/parts/fifthwheel_brig.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/parts/fifthwheel_harpy.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/citadel.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.connection.Trailer_Hookup": [
+      "assets/belroftmotors/jsondefs/parts/boat_trailer_tow_hitch.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/boat_trailer.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_cars.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_dry_van.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_tanker.json#connectionGroups.groupName",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_trucks.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.control.Airhorn": [
+      "assets/belroftmotors/jsondefs/vehicles/citadel.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.control.EMERTS": [
+      "assets/belroftmotors/jsondefs/vehicles/adventure_ambulance.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/adventure_police.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/corallum_police.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_fire_chief.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_police.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_fire_chief.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.control.Emer_Siren": [
+      "assets/belroftmotors/jsondefs/vehicles/emperor_fire_chief.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_fire_chief.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.control.Fire_Siren": [
+      "assets/belroftmotors/jsondefs/vehicles/emperor_fire_chief.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_fire_chief.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.control.Fireworks": [
+      "assets/belroftmotors/jsondefs/vehicles/conquest.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/conquest_police.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.control.Light": [
+      "assets/belroftmotors/jsondefs/vehicles/trailer_cars.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_tanker.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_trucks.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.control.Searchlight": [
+      "assets/belroftmotors/jsondefs/vehicles/fisker_type_a.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/fisker_type_b.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.control.Sign_Light": [
+      "assets/belroftmotors/jsondefs/vehicles/emperor.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.control.Sign_Toggle": [
+      "assets/belroftmotors/jsondefs/vehicles/brotchen.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.control.Siren": [
+      "assets/belroftmotors/jsondefs/vehicles/adventure_ambulance.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/adventure_police.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/conquest_police.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/corallum_police.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_police.json#rendering.customVariables",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_police.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.Bus_Line_Label": [
+      "assets/belroftmotors/jsondefs/vehicles/paragon.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.Company_Label": [
+      "assets/belroftmotors/jsondefs/parts/harpy_dry_van.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_dry_van.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_tanker.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.Company_Line_2": [
+      "assets/belroftmotors/jsondefs/vehicles/emperor.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.Country_Code": [
+      "assets/belroftmotors/jsondefs/vehicles/brotchen.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/cosmos.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/galore.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/paragon.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/sunset.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/voyager.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.Emergency_Label": [
+      "assets/belroftmotors/jsondefs/vehicles/adventure_ambulance.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/corallum_police.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.License_Plate": [
+      "assets/belroftmotors/jsondefs/vehicles/adventure.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/adventure_ambulance.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/adventure_police.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/boat_trailer.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/brotchen.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/bullfrog.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/citadel.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/conquest.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/conquest_police.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/corallum.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/corallum_police.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/cosmos.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_fire_chief.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_police.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/fisker_type_a.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/fisker_type_b.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/galore.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/harpy.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/horizon.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_fire_chief.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_police.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/nugget.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/nugget_police.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/paragon.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/silver.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/starfish.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/sunset.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_cars.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_dry_van.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_tanker.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/trailer_trucks.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/voyager.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.Prefecture_Code": [
+      "assets/belroftmotors/jsondefs/vehicles/cosmos.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/galore.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/sunset.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/voyager.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.Route_Desc": [
+      "assets/belroftmotors/jsondefs/vehicles/paragon.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.Route_Number": [
+      "assets/belroftmotors/jsondefs/vehicles/paragon.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.State_Code": [
+      "assets/belroftmotors/jsondefs/vehicles/brotchen.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/cosmos.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_fire_chief.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_police.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/galore.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/horizon.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/sunset.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/voyager.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.State_Code_Federal_": [
+      "assets/belroftmotors/jsondefs/vehicles/paragon.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.belroftmotors.field.Unit_Number": [
+      "assets/belroftmotors/jsondefs/vehicles/adventure_police.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/emperor_police.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_fire_chief.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/keeper_police.json#rendering.textObjects.fieldName",
+      "assets/belroftmotors/jsondefs/vehicles/nugget_police.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.control.ILUM": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.customVariables",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.customVariables",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.customVariables",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/spaag_2s38.json#rendering.customVariables",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_leo2a7.json#rendering.customVariables",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_t72.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.control.OPEN_RAMP": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.ATGM_Tube_Empty_": [
+      "assets/mtsofficialcombatpack/jsondefs/parts/gun_turret_atgm.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.ATGM_Tube_Loaded_": [
+      "assets/mtsofficialcombatpack/jsondefs/parts/gun_turret_atgm.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Ammunition_Storage": [
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_ifv_bmp3.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_tank_t72.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Commander_Hatch": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Commander_Seat": [
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_tank_t72.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Driver_Hatch": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_t72.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Driver_Seat": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp3.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/spaag_2s38.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_t72.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Front_Left_Door": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Front_Right_Door": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Gunner_Seat": [
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_ifv_bmp3.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_tank_leo2a7.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/parts/turret_tank_t72.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Hatch": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Ignition": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp3.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/spaag_2s38.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_leo2a7.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_t72.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Internal_Storage": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Key": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp3.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/spaag_2s38.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_leo2a7.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_t72.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Left_Door": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Lights": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp3.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/spaag_2s38.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_leo2a7.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_t72.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Parking_Brake": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp3.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/spaag_2s38.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_leo2a7.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_t72.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Rear_Door": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Rear_Left_Door": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Rear_Ramp": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Rear_Ramp_Door": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Rear_Right_Door": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Right_Door": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Roof_Hatch": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Seat": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Shift_Down": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp3.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/spaag_2s38.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_leo2a7.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_t72.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Shift_Up": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/apc_mtlb.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp2.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bmp3.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/ifv_bradley.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_tigr_m.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/spaag_2s38.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_leo2a7.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/tank_t72.json#rendering.guiTextObjects.defaultText",
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Tailgate": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/truck_ural.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Top_Left_Hatch": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialcombatpack.overlay.Top_Right_Hatch": [
+      "assets/mtsofficialcombatpack/jsondefs/vehicles/imv_varta.json#rendering.guiTextObjects.defaultText"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.connection.HOOKUP": [
+      "assets/mtsofficialpack/jsondefs/vehicles/bell47g.json#connectionGroups.groupName",
+      "assets/mtsofficialpack/jsondefs/vehicles/firetruck.json#connectionGroups.groupName",
+      "assets/mtsofficialpack/jsondefs/vehicles/fordmustang69.json#connectionGroups.groupName",
+      "assets/mtsofficialpack/jsondefs/vehicles/ft17.json#connectionGroups.groupName",
+      "assets/mtsofficialpack/jsondefs/vehicles/gmcbrig.json#connectionGroups.groupName",
+      "assets/mtsofficialpack/jsondefs/vehicles/merc230.json#connectionGroups.groupName",
+      "assets/mtsofficialpack/jsondefs/vehicles/quad.json#connectionGroups.groupName",
+      "assets/mtsofficialpack/jsondefs/vehicles/scout.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.connection.Lift": [
+      "assets/mtsofficialpack/jsondefs/vehicles/bell47g.json#connectionGroups.groupName",
+      "assets/mtsofficialpack/jsondefs/vehicles/ft17.json#connectionGroups.groupName",
+      "assets/mtsofficialpack/jsondefs/vehicles/merc230.json#connectionGroups.groupName",
+      "assets/mtsofficialpack/jsondefs/vehicles/scout.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.connection.TRAILER": [
+      "assets/mtsofficialpack/jsondefs/parts/brigbedflat.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.AAH": [
+      "assets/mtsofficialpack/jsondefs/vehicles/gmcbrig.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.AIM": [
+      "assets/mtsofficialpack/jsondefs/vehicles/pzl37los.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.AUXLTS": [
+      "assets/mtsofficialpack/jsondefs/vehicles/firetruck.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.CAMERA": [
+      "assets/mtsofficialpack/jsondefs/parts/camera_vulcanair.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.DOWN": [
+      "assets/mtsofficialpack/jsondefs/parts/hoist_bell206.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.DRILL": [
+      "assets/mtsofficialpack/jsondefs/parts/drill.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.DUMP": [
+      "assets/mtsofficialpack/jsondefs/parts/brigbeddump.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.EMERLTS": [
+      "assets/mtsofficialpack/jsondefs/vehicles/firetruck.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.PLACE": [
+      "assets/mtsofficialpack/jsondefs/parts/brigbeddump.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.RKT": [
+      "assets/mtsofficialpack/jsondefs/parts/testingmodule1.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.SMK": [
+      "assets/mtsofficialpack/jsondefs/parts/testingmodule1.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.SMOKE": [
+      "assets/mtsofficialpack/jsondefs/parts/smokecan_blue.json#rendering.customVariables",
+      "assets/mtsofficialpack/jsondefs/parts/smokecan_green.json#rendering.customVariables",
+      "assets/mtsofficialpack/jsondefs/parts/smokecan_polychrome.json#rendering.customVariables",
+      "assets/mtsofficialpack/jsondefs/parts/smokecan_red.json#rendering.customVariables",
+      "assets/mtsofficialpack/jsondefs/parts/smokecan_white.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.SPOT": [
+      "assets/mtsofficialpack/jsondefs/parts/spotlight_bell206.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.TEST": [
+      "assets/mtsofficialpack/jsondefs/parts/testingmodule1.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.TURRET": [
+      "assets/mtsofficialpack/jsondefs/vehicles/ft17.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.UP": [
+      "assets/mtsofficialpack/jsondefs/parts/hoist_bell206.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.blank": [
+      "assets/mtsofficialpack/jsondefs/parts/testingmodule1.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.control.siren": [
+      "assets/mtsofficialpack/jsondefs/vehicles/firetruck.json#rendering.customVariables"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.field.Callsign": [
+      "assets/mtsofficialpack/jsondefs/vehicles/bell206.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/bell47g.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/comanche.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/e500.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/mc172.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/pzl37los.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/pzlp11.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/skyhawk.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/trimotor.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/vulcanair.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.field.License_Plate": [
+      "assets/mtsofficialpack/jsondefs/vehicles/fordmustang69.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/gmcbrig.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/merc230.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/vehicles/scout.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.field.Price": [
+      "assets/mtsofficialpack/jsondefs/parts/salesign.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.field.text": [
+      "assets/mtsofficialpack/jsondefs/poles/sign_entryforbidden.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/poles/sign_route.json#rendering.textObjects.fieldName",
+      "assets/mtsofficialpack/jsondefs/poles/sign_speedlimit.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.field.url_side": [
+      "assets/mtsofficialpack/jsondefs/parts/brigbedbox.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.panel.default_amogus.AMOGUS": [
+      "assets/mtsofficialpack/jsondefs/panels/default_amogus.json#panel.components.text"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.panel.default_amogus.Angle_Reset": [
+      "assets/mtsofficialpack/jsondefs/panels/default_amogus.json#panel.components.text"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.panel.default_amogus.Blade_Angle": [
+      "assets/mtsofficialpack/jsondefs/panels/default_amogus.json#panel.components.text"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.panel.default_amogus.Blade_Shift": [
+      "assets/mtsofficialpack/jsondefs/panels/default_amogus.json#panel.components.text"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.panel.default_amogus.REVERSE": [
+      "assets/mtsofficialpack/jsondefs/panels/default_amogus.json#panel.components.text"
+    ],
+    "vmct_i18n_patches.mts.pack.mtsofficialpack.panel.default_amogus.Shift_Reset": [
+      "assets/mtsofficialpack/jsondefs/panels/default_amogus.json#panel.components.text"
+    ],
+    "vmct_i18n_patches.mts.pack.oamp.connection.HOOKUP": [
+      "assets/oamp/jsondefs/vehicles/cagouille.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/camaro.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/ecoline.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/escargot.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/highwayman.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/luxorama.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/stationmerc.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/vwbus.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.oamp.connection.Lift": [
+      "assets/oamp/jsondefs/vehicles/cagouille.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/camaro.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/ecoline.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/escargot.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/highwayman.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/luxorama.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/stationmerc.json#connectionGroups.groupName",
+      "assets/oamp/jsondefs/vehicles/vwbus.json#connectionGroups.groupName"
+    ],
+    "vmct_i18n_patches.mts.pack.oamp.field.License_Plate": [
+      "assets/oamp/jsondefs/vehicles/cagouille.json#rendering.textObjects.fieldName",
+      "assets/oamp/jsondefs/vehicles/camaro.json#rendering.textObjects.fieldName",
+      "assets/oamp/jsondefs/vehicles/ecoline.json#rendering.textObjects.fieldName",
+      "assets/oamp/jsondefs/vehicles/escargot.json#rendering.textObjects.fieldName",
+      "assets/oamp/jsondefs/vehicles/highwayman.json#rendering.textObjects.fieldName",
+      "assets/oamp/jsondefs/vehicles/luxorama.json#rendering.textObjects.fieldName",
+      "assets/oamp/jsondefs/vehicles/stationmerc.json#rendering.textObjects.fieldName",
+      "assets/oamp/jsondefs/vehicles/vwbus.json#rendering.textObjects.fieldName"
+    ],
+    "vmct_i18n_patches.mts.radio.error.display": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.error.flac": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.error.missing_content_type": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.error.not_audio": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.error.open_stream": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.error.open_url": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.error.unsupported_audio": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.error.wav": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.status.buffering_attempt": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.status.connecting": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.status.connecting_attempt": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.status.fewer_folders": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.status.internet_ready": "minecrafttransportsimulator.entities.instances.EntityRadio",
+    "vmct_i18n_patches.mts.radio.status.local_info": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.status.local_ready": "minecrafttransportsimulator.entities.instances.EntityRadio",
+    "vmct_i18n_patches.mts.radio.status.no_station": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.status.off": "minecrafttransportsimulator.entities.instances.EntityRadio",
+    "vmct_i18n_patches.mts.radio.status.preset_saved": "minecrafttransportsimulator.guis.instances.GUIRadio#presetButtonClicked",
+    "vmct_i18n_patches.mts.radio.status.server_ready": "minecrafttransportsimulator.entities.instances.EntityRadio",
+    "vmct_i18n_patches.mts.radio.status.stream_info": "minecrafttransportsimulator.sound.RadioStation",
+    "vmct_i18n_patches.mts.radio.status.unsupported_playback": "minecrafttransportsimulator.entities.instances.EntityRadio",
+    "vmct_i18n_patches.mts.radio.url_prompt": "minecrafttransportsimulator.guis.instances.GUIRadio$7#onClicked",
+    "vmct_i18n_patches.mts.recipe.invalid_item_normal": "minecrafttransportsimulator.packloading.PackMaterialComponent#parseFromJSON",
+    "vmct_i18n_patches.mts.recipe.invalid_item_repair": "minecrafttransportsimulator.packloading.PackMaterialComponent#parseFromJSON",
+    "vmct_i18n_patches.mts.recipe.mismatched_count": "minecrafttransportsimulator.packloading.PackMaterialComponent#parseFromJSON",
+    "vmct_i18n_patches.mts.recipe.missing_definition": "minecrafttransportsimulator.packloading.PackMaterialComponent#parseFromJSON",
+    "vmct_i18n_patches.mts.recipe.missing_general": "minecrafttransportsimulator.packloading.PackMaterialComponent#parseFromJSON",
+    "vmct_i18n_patches.mts.recipe.missing_item_normal": "minecrafttransportsimulator.packloading.PackMaterialComponent#parseFromJSON",
+    "vmct_i18n_patches.mts.recipe.missing_item_repair": "minecrafttransportsimulator.packloading.PackMaterialComponent#parseFromJSON",
+    "vmct_i18n_patches.mts.warning.config_backup": "minecrafttransportsimulator.systems.ConfigSystem#loadConfig",
+    "vmct_i18n_patches.mts.warning.config_missing": "minecrafttransportsimulator.systems.ConfigSystem#loadConfig",
+    "vmct_i18n_patches.mts.warning.config_no_backup": "minecrafttransportsimulator.systems.ConfigSystem#loadConfig",
+    "vmct_i18n_patches.mts.warning.panel_missing": "minecrafttransportsimulator.guis.instances.GUIPanel#<init>"
+  },
+  "literals": {
+    "vmct_i18n_patches.mts.booklet.contents": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIBooklet#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.exporter.back": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPackExporter#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.exporter.confirm": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPackExporter#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.exporter.export": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPackExporter#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.exporter.import": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPackExporter#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.exporter.model": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPackExporter#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.exporter.render": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPackExporter#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.exporter.scale": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPackExporter#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.exporter.texture": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPackExporter#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.exporter.x": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPackExporter#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.exporter.y": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPackExporter#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.fluid.invalid": {
+      "at": "mcinterface1201.InterfaceClient#getFluidName",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.autopilot": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.beacon": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.cruise": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.engine": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 2
+    },
+    "vmct_i18n_patches.mts.panel.landing": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.lights": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.magneto": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 2
+    },
+    "vmct_i18n_patches.mts.panel.navigation": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.pitch_trim": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.roll_trim": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.start": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 2
+    },
+    "vmct_i18n_patches.mts.panel.strobe": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.taxi": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.turn": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.panel.yaw_trim": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIPanel#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.back": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.down": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.equalizer": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.internet": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.local": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.off": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.ordered": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.reset": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.server": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.set_url": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.shuffle": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.source": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.up": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.radio.button.volume": {
+      "at": "minecrafttransportsimulator.guis.instances.GUIRadio#setupComponents",
+      "count": 1
+    },
+    "vmct_i18n_patches.mts.unit.health": {
+      "at": "minecrafttransportsimulator.items.instances.ItemItem#addTooltipLines",
+      "count": 2
+    },
+    "vmct_i18n_patches.mts.unit.millibuckets": {
+      "at": "minecrafttransportsimulator.items.instances.ItemPartInteractable#addTooltipLines",
+      "count": 2
+    },
+    "vmct_i18n_patches.mts.warning.entity_culling": {
+      "at": "mcinterface1201.InterfaceClient#onIVClientTick",
+      "static": true
+    }
+  },
+  "mts_version": "25.0.0",
+  "panel_resources": {
+    "assets/mts/jsondefs/panels/default_car.json": {
+      "vmct_i18n_patches.mts.panel.cruise": 1,
+      "vmct_i18n_patches.mts.panel.reverse_thrust": 1
+    },
+    "assets/mts/jsondefs/panels/default_plane.json": {
+      "vmct_i18n_patches.mts.panel.autopilot": 1,
+      "vmct_i18n_patches.mts.panel.landing_gear": 2,
+      "vmct_i18n_patches.mts.panel.reverse_thrust_short": 1
+    }
+  },
+  "patterns": {
+    "editor": [
+      "vmct_i18n_patches.mts.editor.dev_folder_create",
+      "vmct_i18n_patches.mts.editor.write_protected",
+      "vmct_i18n_patches.mts.editor.confirm_export",
+      "vmct_i18n_patches.mts.editor.confirm_again",
+      "vmct_i18n_patches.mts.editor.export_dir",
+      "vmct_i18n_patches.mts.editor.pack_folder_create",
+      "vmct_i18n_patches.mts.editor.save_definition",
+      "vmct_i18n_patches.mts.editor.exported_pack",
+      "vmct_i18n_patches.mts.editor.export_finished",
+      "vmct_i18n_patches.mts.editor.save_timestamp",
+      "vmct_i18n_patches.mts.editor.import_dir",
+      "vmct_i18n_patches.mts.editor.read_timestamp",
+      "vmct_i18n_patches.mts.editor.import_no_errors",
+      "vmct_i18n_patches.mts.editor.import_finished",
+      "vmct_i18n_patches.mts.editor.missing_timestamp",
+      "vmct_i18n_patches.mts.editor.reexport",
+      "vmct_i18n_patches.mts.editor.dev_folder_missing",
+      "vmct_i18n_patches.mts.editor.unsupported_type",
+      "vmct_i18n_patches.mts.editor.imported_file",
+      "vmct_i18n_patches.mts.editor.import_failed"
+    ],
+    "recipe": [
+      "vmct_i18n_patches.mts.recipe.missing_general",
+      "vmct_i18n_patches.mts.recipe.missing_definition",
+      "vmct_i18n_patches.mts.recipe.mismatched_count",
+      "vmct_i18n_patches.mts.recipe.missing_item_normal",
+      "vmct_i18n_patches.mts.recipe.missing_item_repair",
+      "vmct_i18n_patches.mts.recipe.invalid_item_normal",
+      "vmct_i18n_patches.mts.recipe.invalid_item_repair"
+    ],
+    "warning": [
+      "vmct_i18n_patches.mts.warning.config_missing",
+      "vmct_i18n_patches.mts.warning.config_backup",
+      "vmct_i18n_patches.mts.warning.config_no_backup",
+      "vmct_i18n_patches.mts.warning.panel_missing",
+      "vmct_i18n_patches.mts.debug.default_fuel",
+      "vmct_i18n_patches.mts.debug.default_part_missing",
+      "vmct_i18n_patches.mts.debug.default_part_syntax",
+      "vmct_i18n_patches.mts.debug.default_instrument_missing",
+      "vmct_i18n_patches.mts.debug.default_instrument_syntax",
+      "vmct_i18n_patches.mts.debug.vehicle_location",
+      "vmct_i18n_patches.mts.debug.vehicles_stopped",
+      "vmct_i18n_patches.mts.debug.apply_after_no_animations",
+      "vmct_i18n_patches.mts.debug.apply_after_missing_object",
+      "vmct_i18n_patches.mts.debug.bullet_lock_engine",
+      "vmct_i18n_patches.mts.debug.bullet_lock_entity",
+      "vmct_i18n_patches.mts.debug.bullet_timeout",
+      "vmct_i18n_patches.mts.debug.bullet_outside_world",
+      "vmct_i18n_patches.mts.debug.bullet_hit_entity",
+      "vmct_i18n_patches.mts.debug.bullet_hit_block",
+      "vmct_i18n_patches.mts.debug.bullet_proximity_target",
+      "vmct_i18n_patches.mts.debug.bullet_proximity_block",
+      "vmct_i18n_patches.mts.debug.bullet_proximity_vehicle",
+      "vmct_i18n_patches.mts.debug.bullet_proximity_entity",
+      "vmct_i18n_patches.mts.debug.bullet_burst",
+      "vmct_i18n_patches.mts.debug.bullet_explosion",
+      "vmct_i18n_patches.mts.debug.bullet_health",
+      "vmct_i18n_patches.mts.debug.bullet_armor",
+      "vmct_i18n_patches.mts.debug.bullet_armor_exceeded",
+      "vmct_i18n_patches.mts.debug.bullet_hitbox"
+    ]
+  },
+  "readout_resources": {
+    "assets/mts/jsondefs/decors/charger.json": [
+      [
+        "vmct_i18n_patches.mts.readout.charger.dispensed",
+        "DSP:%01.0f",
+        "%01.0f",
+        1
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.charger.purchased",
+        "PUR:%01.0f",
+        "%01.0f",
+        1
+      ]
+    ],
+    "assets/mtsofficialpack/jsondefs/decors/fuelpump.json": [
+      [
+        "vmct_i18n_patches.mts.readout.fuel.level",
+        "LVL:%04.1fb",
+        "%04.1f",
+        2
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.fuel.dispensed",
+        "DISP:%04.1fb",
+        "%04.1f",
+        2
+      ]
+    ],
+    "assets/mtsofficialpack/jsondefs/parts/camera_vulcanair.json": [
+      [
+        "vmct_i18n_patches.mts.readout.camera.night_vision",
+        "NV %2.0f",
+        "%2.0f",
+        1
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.camera.zoom",
+        "Zoom %2.0f",
+        "%2.0f",
+        1
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.camera.yaw",
+        "Yaw %2.00f",
+        "%2.00f",
+        1
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.camera.pitch",
+        "Pitch %2.00f",
+        "%2.00f",
+        1
+      ]
+    ],
+    "assets/mtsofficialcombatpack/jsondefs/instruments/instrument_scope_bmp_30mm.json": [
+      [
+        "vmct_i18n_patches.mts.readout.scope.ammo",
+        "AMMO %3.0f",
+        "%3.0f",
+        1
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.scope.reloading",
+        "RELOADING",
+        "",
+        3
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.scope.grenade",
+        "AGS %3.0f",
+        "%3.0f",
+        1
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.scope.coax",
+        "COAX %3.0f",
+        "%3.0f",
+        1
+      ]
+    ],
+    "assets/mtsofficialcombatpack/jsondefs/instruments/instrument_scope_t72.json": [
+      [
+        "vmct_i18n_patches.mts.readout.scope.ammo",
+        "AMMO %3.0f",
+        "%3.0f",
+        1
+      ]
+    ],
+    "assets/mtsofficialcombatpack/jsondefs/instruments/instrument_scope.json": [
+      [
+        "vmct_i18n_patches.mts.readout.scope.ammo",
+        "AMMO %3.0f",
+        "%3.0f",
+        1
+      ]
+    ],
+    "assets/mtsofficialcombatpack/jsondefs/instruments/instrument_scope_crossbow.json": [
+      [
+        "vmct_i18n_patches.mts.readout.scope.ammo",
+        "AMMO %3.0f",
+        "%3.0f",
+        1
+      ]
+    ],
+    "assets/mtsofficialcombatpack/jsondefs/instruments/instrument_scope_s238_57mm.json": [
+      [
+        "vmct_i18n_patches.mts.readout.scope.ammo",
+        "AMMO %3.0f",
+        "%3.0f",
+        1
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.scope.reloading",
+        "RELOADING",
+        "",
+        2
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.scope.coax",
+        "COAX %3.0f",
+        "%3.0f",
+        1
+      ]
+    ],
+    "assets/mtsofficialcombatpack/jsondefs/instruments/instrument_scope_bradley_atgm.json": [
+      [
+        "vmct_i18n_patches.mts.readout.scope.ammo",
+        "AMMO %3.0f",
+        "%3.0f",
+        1
+      ]
+    ],
+    "assets/mtsofficialcombatpack/jsondefs/instruments/instrument_scope_bmp_atgm.json": [
+      [
+        "vmct_i18n_patches.mts.readout.scope.ammo",
+        "AMMO %3.0f",
+        "%3.0f",
+        1
+      ]
+    ],
+    "assets/mtsofficialcombatpack/jsondefs/instruments/instrument_scope_bradley_25mm.json": [
+      [
+        "vmct_i18n_patches.mts.readout.scope.ammo",
+        "AMMO %3.0f",
+        "%3.0f",
+        1
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.scope.reloading",
+        "RELOADING",
+        "",
+        2
+      ],
+      [
+        "vmct_i18n_patches.mts.readout.scope.coax",
+        "COAX %3.0f",
+        "%3.0f",
+        1
+      ]
+    ]
+  },
+  "texture_resources": {
+    "assets/mtsofficialpack/textures/instruments.png": {
+      "sha256": "3ef7d285a9b91e063c56ff645de0b76c171231fd393c9c6f6214b47278332237",
+      "labels": [
+        [
+          "vmct_i18n_patches.mts.texture.altitude",
+          170,
+          72,
+          46,
+          10,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.heading",
+          297,
+          78,
+          45,
+          10,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.blocks_second",
+          431,
+          73,
+          33,
+          10,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.electric",
+          559,
+          10,
+          37,
+          20,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.left",
+          526,
+          77,
+          13,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.right",
+          611,
+          77,
+          13,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.two_minutes",
+          560,
+          103,
+          40,
+          12,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.left",
+          669,
+          26,
+          17,
+          12,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.right",
+          720,
+          26,
+          17,
+          12,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.two_minutes",
+          687,
+          103,
+          40,
+          12,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.climb",
+          814,
+          41,
+          33,
+          10,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.blocks_second",
+          810,
+          72,
+          42,
+          10,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.lift_reserve",
+          921,
+          68,
+          77,
+          12,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.rpm",
+          430,
+          326,
+          37,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.volts",
+          11,
+          433,
+          13,
+          29,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.amps",
+          103,
+          433,
+          17,
+          29,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.empty",
+          139,
+          424,
+          14,
+          12,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.full",
+          233,
+          424,
+          13,
+          12,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.fuel",
+          175,
+          485,
+          34,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.buckets_minute",
+          555,
+          419,
+          42,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.fuel_flow",
+          557,
+          476,
+          38,
+          20,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.temperature",
+          688,
+          478,
+          33,
+          10,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.nose",
+          815,
+          394,
+          34,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.wing",
+          776,
+          433,
+          30,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.stabilizer",
+          856,
+          433,
+          32,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.trim",
+          815,
+          485,
+          33,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.flaps",
+          909,
+          425,
+          35,
+          10,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.blocks",
+          202,
+          575,
+          28,
+          12,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.dme",
+          168,
+          599,
+          51,
+          19,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.blocks_second",
+          42,
+          739,
+          44,
+          12,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.empty",
+          670,
+          690,
+          14,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.full",
+          722,
+          690,
+          14,
+          11,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.fuel",
+          677,
+          725,
+          55,
+          21,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.car_volts",
+          800,
+          725,
+          63,
+          21,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.temperature",
+          38,
+          853,
+          51,
+          21,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.temperature",
+          166,
+          853,
+          51,
+          21,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.rpm",
+          48,
+          996,
+          30,
+          12,
+          "ff181818",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.reverse",
+          466,
+          942,
+          35,
+          35,
+          "ffd0d0d0",
+          "ff1b54fe"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.neutral",
+          506,
+          942,
+          35,
+          35,
+          "ffd0d0d0",
+          "ffec1828"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          311,
+          148,
+          17,
+          18,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east",
+          271,
+          184,
+          19,
+          18,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          344,
+          184,
+          19,
+          18,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          311,
+          220,
+          18,
+          18,
+          "00000000",
+          "fff5f5f5"
+        ]
+      ]
+    },
+    "assets/mtsofficialcombatpack/textures/scopes/instrument_scopet72_translucent.png": {
+      "sha256": "03de65572d1e0325152dea6e357d5f83c797f0f9728b513e1548f86f801686b6",
+      "labels": [
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          143,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          251,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          359,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          467,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          575,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          683,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          791,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          899,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          1007,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ]
+      ]
+    },
+    "assets/mtsofficialcombatpack/textures/scopes/instrument_scopebradley_atgm_translucent.png": {
+      "sha256": "66031ae004963382203c9dc662f53f93ce8828756e0313b8977482cadaacc779",
+      "labels": [
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          143,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          251,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          359,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          467,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          575,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          683,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          791,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          899,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          1007,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ]
+      ]
+    },
+    "assets/mtsofficialcombatpack/textures/scopes/instrument_scope_crossbow_translucent.png": {
+      "sha256": "ebb4ed0633063a4aec6d4a847128a0d0bded1335f7ac1c28c0f02b9ac207c079",
+      "labels": [
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          143,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          251,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          359,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          467,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          575,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          683,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          791,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          899,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          1007,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ]
+      ]
+    },
+    "assets/mtsofficialcombatpack/textures/scopes/instrument_scope_translucent.png": {
+      "sha256": "e31220ede7f7da2e6e58ac3a4be85574ec1efdb4ac0edaef7f30dd2de84c1e63",
+      "labels": [
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          143,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          251,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          359,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          467,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          575,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          683,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          791,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          899,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          1007,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ]
+      ]
+    },
+    "assets/mtsofficialcombatpack/textures/scopes/instrument_scope_s238_57mm_translucent.png": {
+      "sha256": "8340fb0bd756ed0a34c32ee7af6f272d1979c72711d44a6e498995e0bd11b9b6",
+      "labels": [
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          143,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          251,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          359,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          467,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          575,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          683,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          791,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          899,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          1007,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ]
+      ]
+    },
+    "assets/mtsofficialcombatpack/textures/scopes/instrument_scope_bmp_atgm_translucent.png": {
+      "sha256": "c2f500b80fbc8240d0ca1219230ea4d6abb9836b67f3634a90692321de69ac18",
+      "labels": [
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          143,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          251,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          359,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          467,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          575,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          683,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          791,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          899,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          1007,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ]
+      ]
+    },
+    "assets/mtsofficialcombatpack/textures/scopes/instrument_scope_bmp_30mm_translucent.png": {
+      "sha256": "d683ad2ffe01810e291f359b7ede4abb572194e94f4803109c660137168f27b6",
+      "labels": [
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          143,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          251,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          359,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          467,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          575,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          683,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          791,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          899,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          1007,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ]
+      ]
+    },
+    "assets/mtsofficialcombatpack/textures/scopes/instrument_scopebradley_25mm_translucent.png": {
+      "sha256": "102d81ff2fc853241a35e7662793ed82b72f87154a965d6f0a42ca6712e61aa2",
+      "labels": [
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          143,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          251,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          359,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          467,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          575,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.north",
+          683,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.east_alt",
+          791,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.south",
+          899,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ],
+        [
+          "vmct_i18n_patches.mts.texture.west",
+          1007,
+          14,
+          12,
+          10,
+          "00000000",
+          "fff5f5f5"
+        ]
+      ]
+    }
+  },
+  "art_sources": {
+    "Immersive Vehicles-1.20.1-25.0.0.jar": "bad08b8ddddfd2611ddaed5917b4049a55c040f93b3ab482c55b6e1a808ddc21",
+    "MTS Official Pack-1.20.1-V29.jar": "a6ca5d37a89fd398cafd96fc8f87673cec5b0247c1651bc0b9f02b23f86c7908",
+    "OCoP-Beta1.jar": "50bbb4d81d2c6aa1994cdb72ad977fefdde37a625d871be20a37bce2ddf9cbd2"
+  }
+}

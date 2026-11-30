@@ -1,0 +1,39 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "top.vmct.i18npatches.mts.mixin",
+  "plugin": "top.vmct.i18npatches.mts.MtsMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["ForgeDeathMessageMixin"],
+  "client": [
+    "BenchMessageMixin",
+    "ConfigLightCountTooltipMixin",
+    "ConfigToggleRenderMixin",
+    "ConfigToggleTooltipMixin",
+    "DebugChatMixin",
+    "EntityReadoutMixin",
+    "FontDataMixin",
+    "InstrumentReadoutMixin",
+    "InstrumentTextureMixin",
+    "ForgeJoystickLabelsMixin",
+    "ForgeKeyMappingLabelsMixin",
+    "ForgeKeyMappingsAccessorMixin",
+    "GuiBeaconTextMixin",
+    "GuiConfigMixin",
+    "GuiHudMixin",
+    "GuiMouseBindingMixin",
+    "GuiOverlayMixin",
+    "GuiSignalDirectionMixin",
+    "PackEditorReportMixin",
+    "PackOverlayTextMixin",
+    "PanelConnectionAccessor",
+    "PanelLabelsMixin",
+    "PartGunAmmoMixin",
+    "RadioDisplayMixin",
+    "RadioPromptRenderMixin",
+    "RadioStationDisplayAccessorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
