@@ -17,7 +17,7 @@
 需要 Python 3.11 或更新版本、JDK 17、Forge 1.20.1 客户端依赖和对应的 MTS JAR。从仓库根目录执行。
 
 ```powershell
-python tools/vmct-i18n/build_patch.py --mts $mtsJar --libraries $minecraftLibraries --java-home $jdk17
+python build_patch.py --mts $mtsJar --libraries $minecraftLibraries --java-home $jdk17
 ```
 
 [英文](src/main/resources/assets/vmct_i18n_patches/lang/en_us.json)和[简体中文](src/main/resources/assets/vmct_i18n_patches/lang/zh_cn.json)使用标准 Minecraft 语言文件。[来源索引](origins.json)记录字面量、含变量的格式、内容包定义和仪表贴图。更新内容包时可用 `--content-pack` 传入对应 JAR，构建会校验原始读数字串和贴图摘要。
