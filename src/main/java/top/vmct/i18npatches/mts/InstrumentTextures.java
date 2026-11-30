@@ -20,7 +20,6 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.locale.Language;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.ResourceManager;
-import top.vmct.i18npatches.VmctI18nPatches;
 
 public final class InstrumentTextures {
     public record Label(String key, String english, int x, int y, int width, int height, int background, int color) {}
@@ -35,7 +34,7 @@ public final class InstrumentTextures {
 
         String locale = Minecraft.m_91087_().m_91102_().m_264236_();
         Map<String, String> language = new HashMap<>();
-        for (var resource : resources.m_213829_(new ResourceLocation(VmctI18nPatches.ID, "lang/" + locale + ".json"))) {
+        for (var resource : resources.m_213829_(new ResourceLocation(MtsResources.NAMESPACE, "lang/" + locale + ".json"))) {
             try (InputStream translations = resource.m_215507_()) {
                 Language.m_128108_(translations, language::put);
             } catch (IOException | RuntimeException e) {

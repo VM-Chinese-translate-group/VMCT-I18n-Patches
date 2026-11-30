@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-import top.vmct.i18npatches.VmctI18nPatches;
+import top.vmct.i18npatches.mts.MtsResources;
 
 @Mixin(targets = "mcinterface1201.WrapperEntity$1", remap = false)
 abstract class ForgeDeathMessageMixin {
@@ -26,7 +26,7 @@ abstract class ForgeDeathMessageMixin {
             return;
         }
         Entity attacker = ((DamageSource) (Object) this).m_7639_();
-        String key = VmctI18nPatches.ID + ".mts." + entry.key;
+        String key = MtsResources.NAMESPACE + ".mts." + entry.key;
         String fallback = entry.getDefaultValue();
         callback.setReturnValue(attacker == null
                 ? Component.m_264642_(key, fallback, victim.m_5446_())

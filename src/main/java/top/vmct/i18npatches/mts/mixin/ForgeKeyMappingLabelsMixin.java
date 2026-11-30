@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.Redirect;
-import top.vmct.i18npatches.VmctI18nPatches;
+import top.vmct.i18npatches.mts.MtsResources;
 
 @Pseudo
 @Mixin(targets = {
@@ -34,16 +34,16 @@ abstract class ForgeKeyMappingLabelsMixin {
             index = 0)
     private String mtsi18n$translateKeyMappingCategory(String category) {
         return "Immersive Vehicles (MTS)".equals(category)
-                ? VmctI18nPatches.ID + ".mts.forge.keys.category" : category;
+                ? MtsResources.NAMESPACE + ".mts.forge.keys.category" : category;
     }
 
     @Unique
     private static String mtsi18n$getKeyMappingLabel(KeyMapping mapping) {
         if (mapping == ForgeKeyMappingsAccessorMixin.mtsi18n$getConfigKey()) {
-            return VmctI18nPatches.ID + ".mts.forge.keys.config";
+            return MtsResources.NAMESPACE + ".mts.forge.keys.config";
         }
         if (mapping == ForgeKeyMappingsAccessorMixin.mtsi18n$getImportKey()) {
-            return VmctI18nPatches.ID + ".mts.forge.keys.import";
+            return MtsResources.NAMESPACE + ".mts.forge.keys.import";
         }
         return mapping.m_90860_();
     }
