@@ -13,3 +13,5 @@
 到对应分支查看构建说明和英文来源索引。语言文件放在 `src/main/resources/assets/<补丁 ID>/lang/`。新增上游版本时，请核对注入点，记录文本或贴图出处，并说明实际验证的界面。推荐复用已有语言键，方便资源包更新译文。
 
 分支更新后，GitHub Actions 构建并发布补丁 ZIP，再更新 [元数据仓库](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Metadata) 的兼容数据。一般安装只需入口模组，由入口自动选择补丁。也可以在本仓库的 Releases 下载入口专用 ZIP。
+
+每天香港时间 04:17，清理工作流按发布时间为每个目标模组保留最近三个 Release。仍被元数据引用的 Release 会额外保留。手动运行默认预览待清理项。
