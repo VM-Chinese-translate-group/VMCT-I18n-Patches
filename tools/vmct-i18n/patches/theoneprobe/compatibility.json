@@ -1,7 +1,0 @@
-{
-  "target": "theoneprobe",
-  "patchId": "vmct_i18n_theoneprobe",
-  "compatibility": [
-    {"targetVersion": "1.20.1-10.0.5", "minecraft": "1.20.1", "loader": "forge", "forge": "47.4.10", "side": "CLIENT"}
-  ]
-}

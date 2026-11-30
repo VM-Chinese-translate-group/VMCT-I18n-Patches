@@ -12,7 +12,6 @@ import tomllib
 from zipfile import ZIP_DEFLATED, ZipFile
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[3]
 MOD = "vmct_i18n_theoneprobe"
 PACKAGE = "top.vmct.i18npatches.theoneprobe"
 MIXINS = MOD + ".mixins.json"
@@ -119,12 +118,10 @@ def build(args):
 
     origins_file = HERE / "origins.json"
     origins = read_json(origins_file)
-    assets = Path("kubejs/assets") / MOD / "lang"
-    catalogs = {
-        "en_us": ROOT / "Source" / assets / "en_us.json",
-        "zh_cn": ROOT / "CNPack" / assets / "zh_cn.json",
-    }
-    validate_catalogs(origins, *map(read_json, catalogs.values()))
+    catalogs = [HERE / "src/main/resources/assets" / MOD / "lang" / name
+                for name in ("en_us.json", "zh_cn.json")]
+    english, chinese = map(read_json, catalogs)
+    validate_catalogs(origins, english, chinese)
 
     libs = args.libraries.resolve()
     forge = "1.20.1-" + args.forge
@@ -146,10 +143,9 @@ def build(args):
 
     src = HERE / "src/main"
     resources = src / "resources"
-    logo = HERE.parents[1] / "src/main/resources/vmct-i18n-logo.png"
     manifest = tomllib.loads((resources / "META-INF/mods.toml").read_text(encoding="utf-8"))
     version = manifest["mods"][0]["version"]
-    destination = ROOT / "build/vmct-i18n"
+    destination = Path("build/vmct-i18n").resolve()
     destination.mkdir(parents=True, exist_ok=True)
     output = destination / f"vmct-i18n-theoneprobe-{version}.jar"
 
@@ -180,11 +176,8 @@ def build(args):
                 for path in sorted(folder.rglob("*")):
                     if path.is_file():
                         jar.writestr(path.relative_to(folder).as_posix(), path.read_bytes())
-            jar.writestr(logo.name, logo.read_bytes())
-            for language, path in catalogs.items():
-                jar.writestr(f"assets/{MOD}/lang/{language}.json", path.read_bytes())
         staging.replace(output)
-    print(f"Built {output} ({len(read_json(catalogs['en_us']))} translation keys)")
+    print(f"Built {output} ({len(english)} translation keys)")
 
 
 if __name__ == "__main__":
