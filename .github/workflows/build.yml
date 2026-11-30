@@ -94,7 +94,7 @@ jobs:
               --title "$GITHUB_REF_NAME localization patch" --latest=false dist/*.jar
           else
             mkdir checked
-            gh release download "$tag" -R "$GITHUB_REPOSITORY" --pattern 'patch-*.jar' --dir checked
+            gh release download "$tag" -R "$GITHUB_REPOSITORY" --pattern 'vmct-i18n-*.jar' --dir checked
             cmp dist/*.jar checked/*.jar
           fi
       - uses: actions/checkout@v4

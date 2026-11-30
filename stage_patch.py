@@ -37,11 +37,15 @@ if __name__ == "__main__":
             raise ValueError("Target version declarations differ between compatibility list and JAR.")
     digest = sha256(args.jar.read_bytes()).hexdigest()
     tag = f"{target}-{args.commit}"
+    patch_version = mod["version"]
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.+-]{0,127}", patch_version):
+        raise ValueError("Invalid patch version.")
+    asset = f"vmct-i18n-{target}-{patch_version}-{digest[:12]}.jar"
     rows = [
-        dict(item, target=target, id=patch_id, patchVersion=mod["version"], tag=tag,
+        dict(item, target=target, id=patch_id, patchVersion=patch_version, tag=tag,
              sha256=digest, bytes=args.jar.stat().st_size)
         for item in definition["compatibility"]
     ]
     args.output.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(args.jar, args.output / f"patch-{digest}.jar")
+    shutil.copy2(args.jar, args.output / asset)
     (args.output / f"{target}.json").write_text(json.dumps(rows, indent=2) + "\n", encoding="utf-8")
