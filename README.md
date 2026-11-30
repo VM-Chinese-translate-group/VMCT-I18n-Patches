@@ -1,0 +1,15 @@
+# VMCT-I18n Patches
+
+此仓库维护 [VM汉化组本地化补丁](https://github.com/VM-Chinese-translate-group/VMCT-I18n) 的独立补丁。每个目标模组有一个分支和独立 JAR。分支中的 `compatibility.json` 列出该补丁适用的所有目标版本、Minecraft 和加载器版本、运行端。
+
+| 分支 | 目标模组 | 目标版本 | 运行端 |
+| --- | --- | --- | --- |
+| [mts](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/mts) | 沉浸载具（Immersive Vehicles） | 25.0.0 | 客户端和服务端 |
+| [theoneprobe](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/theoneprobe) | The One Probe | 10.0.5 | 客户端 |
+| [openpartiesandclaims](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/openpartiesandclaims) | Open Parties and Claims | 0.33.0 | 客户端和服务端 |
+
+## 维护补丁
+
+到对应分支查看构建说明、英文来源表和语言资源。新增上游版本时，请核对注入点，记录文本或贴图出处，并说明实际验证的界面。推荐复用已有语言键，方便资源包更新译文。
+
+分支更新后，GitHub Actions 构建并发布补丁 JAR，再更新 [元数据仓库](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Metadata) 的兼容数据。一般安装只需入口模组，由入口自动选择补丁。也可以在本仓库的 Releases 下载独立 JAR。
