@@ -1,7 +1,7 @@
 name: Build and publish localization patch
 on:
   push:
-    branches: ['**', '!main', '!preview', '!stable']
+    branches: ['*', '!main', '!preview', '!stable']
   workflow_dispatch:
 
 permissions:
@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.ref_type == 'branch' && github.ref_name != 'main' && github.ref_name != 'preview' && github.ref_name != 'stable'
+    if: github.ref_type == 'branch' && !contains(github.ref_name, '/') && github.ref_name != 'main' && github.ref_name != 'preview' && github.ref_name != 'stable'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -66,7 +66,7 @@ jobs:
               ;;
           esac
           python3 build_patch.py "--$target" ".input/$target.jar" --libraries .forge/libraries --java-home "$JAVA_HOME"
-          python3 stage_patch.py compatibility.json build/vmct-i18n/*.jar dist "$GITHUB_SHA"
+          python3 stage_patch.py compatibility.json build/vmct-i18n/*.zip dist "$GITHUB_SHA"
       - uses: actions/upload-artifact@v4
         with:
           name: checked-patch
@@ -91,11 +91,11 @@ jobs:
           tag="$GITHUB_REF_NAME-$GITHUB_SHA"
           if ! gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-              --title "$GITHUB_REF_NAME localization patch" --latest=false dist/*.jar
+              --title "$GITHUB_REF_NAME localization patch" --latest=false dist/*.zip
           else
             mkdir checked
-            gh release download "$tag" -R "$GITHUB_REPOSITORY" --pattern 'vmct-i18n-*.jar' --dir checked
-            cmp dist/*.jar checked/*.jar
+            gh release download "$tag" -R "$GITHUB_REPOSITORY" --pattern 'vmct-i18n-*.zip' --dir checked
+            cmp dist/*.zip checked/*.zip
           fi
       - uses: actions/checkout@v4
         with:

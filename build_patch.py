@@ -8,7 +8,6 @@ from pathlib import Path
 import re
 import subprocess
 import tempfile
-import tomllib
 from zipfile import ZIP_DEFLATED, ZipFile
 
 HERE = Path(__file__).resolve().parent
@@ -175,11 +174,12 @@ def build(args):
 
     src = HERE / "src/main"
     resources = src / "resources"
-    metadata = tomllib.loads((resources / "META-INF/mods.toml").read_text(encoding="utf-8"))
-    version = metadata["mods"][0]["version"]
+    version = (HERE / "VERSION").read_text(encoding="ascii").strip()
+    compatibility = (HERE / "compatibility.json").read_bytes()
+    definition = json.loads(compatibility)
     destination = Path("build/vmct-i18n").resolve()
     destination.mkdir(parents=True, exist_ok=True)
-    output = destination / f"vmct-i18n-openpartiesandclaims-{version}.jar"
+    output = destination / f"vmct-i18n-{definition['target']}-{version}.zip"
     with tempfile.TemporaryDirectory(dir=destination) as temporary:
         work = Path(temporary)
         classes = work / "classes"
@@ -210,8 +210,10 @@ def build(args):
 
         staging = work / output.name
         with ZipFile(staging, "w", compression=ZIP_DEFLATED) as jar:
-            jar.writestr("META-INF/vmct-i18n-compatibility.json", (HERE / "compatibility.json").read_bytes())
-            jar.writestr("META-INF/MANIFEST.MF", f"Manifest-Version: 1.0\r\nMixinConfigs: {MIXINS}\r\n\r\n")
+            jar.writestr("compatibility.json", compatibility)
+            jar.writestr("patch.properties",
+                         f"format=1\ntarget={definition['target']}\nid={definition['patchId']}\n"
+                         f"patchVersion={version}\nmixins={MIXINS}\n")
             jar.writestr(MIXINS, json.dumps(config, indent=2) + "\n")
             for folder in (classes, resources):
                 for path in sorted(folder.rglob("*")):

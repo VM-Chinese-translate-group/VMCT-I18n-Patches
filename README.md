@@ -15,7 +15,9 @@
 从仓库根目录执行，需要 Python 3.11 或更新版本、JDK 17 和已安装的 Forge 客户端依赖。
 
 ```powershell
-python build_patch.py --openpartiesandclaims $claimsJar --libraries $minecraftLibraries --java-home $jdk17
+python tools/vmct-i18n/patches/openpartiesandclaims/build_patch.py --openpartiesandclaims $claimsJar --libraries $minecraftLibraries --java-home $jdk17
 ```
 
 [英文](src/main/resources/assets/vmct_i18n_openpartiesandclaims/lang/en_us.json)和[简体中文](src/main/resources/assets/vmct_i18n_openpartiesandclaims/lang/zh_cn.json)使用标准 Minecraft 语言文件。[来源索引](origins.json)记录各注入点和上游文本。
+
+构建产物为 VMCT 入口专用 ZIP。入口按兼容清单启用相应的本地化补丁。
