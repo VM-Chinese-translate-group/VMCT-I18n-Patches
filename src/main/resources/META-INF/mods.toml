@@ -4,16 +4,16 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "vmct_i18n_patches"
-version = "1.0.1"
+version = "1.0.2"
 # Publish localization fixes for multiple mods under the VM translation group's name.
 # Use the top.vmct package namespace and credit Maxing in the mod metadata.
-displayName = "VM汉化组本地化补丁"
+displayName = "VMCT Localization Patch - Immersive Vehicles (MTS)"
 authors = "Maxing"
 # Use the VM Chinese wordmark and a shared localization badge for all patch modules.
 logoFile = "vmct-i18n-logo.png"
 logoBlur = false
 displayTest = "IGNORE_ALL_VERSION"
-description = "VM Translation Group localization patches for Minecraft mods."
+description = "Adds localization support to Immersive Vehicles (MTS)."
 
 [[dependencies.vmct_i18n_patches]]
 modId = "minecraft"
