@@ -105,6 +105,10 @@ def main():
             for release in all_releases)):
         print(f"No published release referenced by metadata for {args.published_tag}")
         return
+    if target is not None and os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+            print("published=true", file=output)
+
     candidates = plan(all_releases, referenced, target)
     if not candidates:
         print("No expired patch releases")
