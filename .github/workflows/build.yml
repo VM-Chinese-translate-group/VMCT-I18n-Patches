@@ -60,6 +60,10 @@ jobs:
               curl -fL --retry 2 https://cdn.modrinth.com/data/gF3BGWvG/versions/Ec8wDd9H/open-parties-and-claims-forge-1.20.1-0.33.0.jar \
                 -o .input/openpartiesandclaims.jar
               ;;
+            customnpcs)
+              curl -fL --retry 2 https://edge.forgecdn.net/files/8414/335/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar \
+                -o .input/customnpcs.jar
+              ;;
             *)
               echo "Set the upstream resource and build command for $target." >&2
               exit 1

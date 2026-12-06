@@ -1,17 +1,15 @@
-# VMCT-I18n Patches
+# Custom NPCs 阵营名本地化
 
-此仓库维护 [VM汉化组本地化补丁](https://github.com/VM-Chinese-translate-group/VMCT-I18n) 的独立补丁。每个目标模组有一个分支和入口专用 ZIP。分支中的 `compatibility.json` 声明作者 `author`，并列出目标模组版本、Minecraft 和加载器版本及运行端。入口从 ZIP 的包描述读取作者并显示署名。
+适配 DeceasedCraft Dev 使用的 Custom NPCs GBPort 1.20.1.20260711、Minecraft 1.20.1 和 Forge 47.4.10。[兼容清单](compatibility.json)记录了上游 JAR 的摘要。
 
-| 分支 | 目标模组 | 目标版本 | 运行端 |
-| --- | --- | --- | --- |
-| [mts](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/mts) | 沉浸载具（Immersive Vehicles） | 25.0.0 | 客户端和服务端 |
-| [theoneprobe](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/theoneprobe) | The One Probe | 10.0.5 | 客户端 |
-| [openpartiesandclaims](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Patches/tree/openpartiesandclaims) | Open Parties and Claims | 0.33.0 | 客户端和服务端 |
+阵营名来自实例目录的 `customnpcs/factions.dat`，位于压缩 NBT 的 `NPCFactions[].Name`。阵营 0、1、2 由 Custom NPCs 初始化，阵营 4、5 由整合包提供。
 
-## 维护补丁
+补丁内置 [英文](src/main/resources/assets/customnpcs/lang/en_us.json)和[简体中文](src/main/resources/assets/customnpcs/lang/zh_cn.json)语言文件。原生玩家阵营页直接查询这些条目。Dochi's RPG Maker 0.3.5 的阵营总览和对话悬浮提示通过补丁查询相同的条目。服务端加载补丁后，原生声望变化消息也会将阵营名作为可翻译参数发给客户端。
 
-到对应分支查看构建说明和英文来源索引。语言文件放在 `src/main/resources/assets/<补丁 ID>/lang/`。新增上游版本时，请核对注入点，记录文本或贴图出处，并说明实际验证的界面。推荐复用已有语言键，方便资源包更新译文。
+在补丁源码目录下构建，需要 Python 3.11 或更新版本、JDK 17 和已安装的 Forge 客户端依赖。
 
-分支更新后，GitHub Actions 构建并发布补丁 ZIP，再更新 [元数据仓库](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Metadata) 的兼容数据。一般安装只需入口模组，由入口自动选择补丁。也可以在本仓库的 Releases 下载入口专用 ZIP。
+```sh
+python3 build_patch.py --customnpcs "$customNpcsJar" --libraries "$minecraftLibraries" --java-home "$jdk17"
+```
 
-补丁发布成功并更新元数据后，清理工作流按发布时间为对应目标模组保留最近三个 Release。仍被元数据引用的 Release 会额外保留。手动运行用于预览待清理项。
+产物为 `build/vmct-i18n/vmct-i18n-customnpcs-1.0.0.zip`。VMCT-I18n 入口通过签名目录匹配并加载补丁。
