@@ -15,13 +15,13 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import top.vmct.i18npatches.mts.MtsResources;
 
-@Mixin(targets = "mcinterface1201.WrapperEntity$1", remap = false)
+@Mixin(targets = "mcinterface1201.WrapperEntity$IVDamageSource", remap = false)
 abstract class ForgeDeathMessageMixin {
-    @Shadow @Final private Damage val$damage;
+    @Shadow @Final private Damage damage;
 
-    @Inject(method = "m_6157_", at = @At("HEAD"), cancellable = true)
+    @Inject(method = "m_6157_(Lnet/minecraft/world/entity/LivingEntity;)Lnet/minecraft/network/chat/Component;", at = @At("HEAD"), cancellable = true)
     private void mtsi18n$translateDeathMessage(LivingEntity victim, CallbackInfoReturnable<Component> callback) {
-        LanguageEntry entry = val$damage.language;
+        LanguageEntry entry = damage.language;
         if (entry == null || entry.key == null || !mtsi18n$isBuiltInDeath(entry.key)) {
             return;
         }

@@ -3,7 +3,6 @@ package top.vmct.i18npatches.mts.mixin;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
-import minecrafttransportsimulator.baseclasses.ColorRGB;
 import minecrafttransportsimulator.guis.components.AGUIComponent;
 import minecrafttransportsimulator.guis.components.GUIComponentButton;
 import minecrafttransportsimulator.guis.components.GUIComponentLabel;
@@ -40,6 +39,7 @@ abstract class GuiConfigMixin implements ConfigScreenLayout.Owner {
     @Shadow private GUIComponentButton finishKeyboardBindingsButton;
     @Shadow private GUIComponentLabel controlSelectionFaultLabel;
     @Shadow @Final private Map<GUIComponentButton, JSONConfigEntry<Integer>> renderNumberButtons;
+    @Shadow @Final private Map<GUIComponentButton, JSONConfigEntry<Integer>> controlNumberButtons;
     @Shadow @Final private Map<GUIComponentButton, String> controlSelectionButtons;
 
     @Unique private final ConfigScreenLayout mtsi18n$layout = new ConfigScreenLayout();
@@ -109,20 +109,22 @@ abstract class GuiConfigMixin implements ConfigScreenLayout.Owner {
         return Integer.MAX_VALUE;
     }
 
-    @Redirect(method = "populateConfigButtonList(Ljava/util/Map;Ljava/lang/Object;I)V",
-            at = @At(value = "NEW", target = "(IILminecrafttransportsimulator/baseclasses/ColorRGB;Ljava/lang/String;)"
-                    + "Lminecrafttransportsimulator/guis/components/GUIComponentLabel;"), require = 2, allow = 2)
-    private GUIComponentLabel mtsi18n$settingLabel(int x, int y, ColorRGB color, String fieldName) {
-        return new GUIComponentLabel(x, y, color, Texts.literal("config." + fieldName.toLowerCase(Locale.ROOT), fieldName));
+    @Redirect(method = "addConfigOptionLabel",
+            at = @At(value = "INVOKE", target = "Lminecrafttransportsimulator/systems/LanguageSystem;"
+                    + "getConfigSettingLabel(Ljava/lang/String;)Ljava/lang/String;"), require = 1, allow = 1)
+    private String mtsi18n$settingLabel(String fieldName) {
+        return Texts.literal("config." + fieldName.toLowerCase(Locale.ROOT),
+                LanguageSystem.getConfigSettingLabel(fieldName));
     }
 
-    @Redirect(method = "populateConfigButtonList(Ljava/util/Map;Ljava/lang/Object;I)V",
+    @Redirect(method = "addConfigOptionLabel",
             at = @At(value = "INVOKE", target = "Lminecrafttransportsimulator/guis/components/GUIComponentLabel;"
                     + "setComponent(Lminecrafttransportsimulator/guis/components/AGUIComponent;)Lminecrafttransportsimulator/guis/components/GUIComponentLabel;"),
-            require = 2, allow = 2)
+            require = 1, allow = 1)
     private GUIComponentLabel mtsi18n$registerOption(GUIComponentLabel label, AGUIComponent component) {
         var button = (GUIComponentButton) component;
-        mtsi18n$layout.addOption(label, button, renderNumberButtons.containsKey(button));
+        mtsi18n$layout.addOption(label, button,
+                renderNumberButtons.containsKey(button) || controlNumberButtons.containsKey(button));
         return label.setComponent(button);
     }
 

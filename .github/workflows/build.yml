@@ -18,7 +18,6 @@ jobs:
     timeout-minutes: 20
     permissions:
       contents: read
-      id-token: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,13 +33,6 @@ jobs:
           key: forge-client-1.20.1-47.4.10-v2
       - run: python3 install_forge.py .forge
         if: steps.forge.outputs.cache-hit != 'true'
-      - uses: aliyun/setup-aliyun-cli-action@v1
-        if: github.ref_name == 'mts'
-      - uses: aliyun/configure-aliyun-credentials-action@v1
-        if: github.ref_name == 'mts'
-        with:
-          oidc-provider-arn: ${{ vars.ALIYUN_OIDC_PROVIDER }}
-          role-to-assume: ${{ vars.ALIYUN_INPUT_ROLE }}
       - name: Build patch from checked upstream input
         run: |
           set -euo pipefail
@@ -49,9 +41,7 @@ jobs:
           mkdir -p .input
           case "$target" in
             mts)
-              aliyun oss cp oss://vmct-i18n-build-inputs/mts/forge-1.20.1-25.0.0.jar .input/mts.jar \
-                --region cn-beijing --endpoint oss-cn-beijing.aliyuncs.com
-              echo "bad08b8ddddfd2611ddaed5917b4049a55c040f93b3ab482c55b6e1a808ddc21  .input/mts.jar" | sha256sum -c -
+              curl -fL --retry 2 https://mediafilez.forgecdn.net/files/10155/457/Immersive-Vehicles-1.20.1-25.0.0.jar -o .input/mts.jar
               ;;
             theoneprobe)
               curl -fL --retry 2 https://edge.forgecdn.net/files/9523/565/theoneprobe-1.20.1-10.0.5.jar -o .input/theoneprobe.jar

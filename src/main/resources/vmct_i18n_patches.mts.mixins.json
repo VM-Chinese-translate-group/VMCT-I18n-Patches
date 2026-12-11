@@ -7,10 +7,9 @@
   "mixins": ["ForgeDeathMessageMixin"],
   "client": [
     "BenchMessageMixin",
-    "ConfigLightCountTooltipMixin",
+    "ConfigOptionTooltipMixin",
     "ConfigScreenInputMixin",
     "ConfigScreenRenderMixin",
-    "ConfigToggleTooltipMixin",
     "DebugChatMixin",
     "EngineLanguageKeyMixin",
     "EngineTooltipMixin",
