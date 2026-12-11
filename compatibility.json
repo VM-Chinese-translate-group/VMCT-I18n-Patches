@@ -5,7 +5,7 @@
   "compatibility": [
     {
       "targetVersion": "25.0.0",
-      "targetSha256": "bad08b8ddddfd2611ddaed5917b4049a55c040f93b3ab482c55b6e1a808ddc21",
+      "targetSha256": "8205be492cb27899a72f802f8f402a0296f5c876e6b9b3a3ea350e1c413a9684",
       "minecraft": "1.20.1",
       "loader": "forge",
       "forge": "47.4.10",
@@ -13,7 +13,7 @@
     }
   ],
   "contentPacks": {
-    "MTS Official Pack": ["V29"],
+    "MTS Official Pack": ["V29", "V30"],
     "MTS Official Combat Pack": ["Beta1"],
     "Belroft Motors": ["Mk-17-5"],
     "Official Automobile Pack": ["V3"]

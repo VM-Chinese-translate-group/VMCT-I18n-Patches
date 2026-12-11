@@ -224,6 +224,13 @@ def build(args):
     author = definition["author"].replace("\\", "\\\\")
     origins = load_json(HERE / "origins.json")
     supported_mts = origins["mts_version"]
+    # A pre-release JAR can report the same Implementation-Version as the official release.
+    target_hashes = {entry["targetSha256"] for entry in definition["compatibility"]
+                     if entry["targetVersion"] == supported_mts}
+    with args.mts.open("rb") as upstream:
+        digest = sha256(upstream.read()).hexdigest()
+    if digest not in target_hashes:
+        raise ValueError(f"Unsupported MTS JAR SHA-256 for {supported_mts}: {digest}.")
     with ZipFile(args.mts) as original:
         manifest = original.read("META-INF/MANIFEST.MF").decode()
         if f"Implementation-Version: {supported_mts}" not in manifest.splitlines():
