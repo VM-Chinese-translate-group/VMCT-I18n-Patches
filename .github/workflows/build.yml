@@ -50,12 +50,12 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: actions/cache@v4
-        if: "!matrix.item.early"
+        if: "!matrix.item.early && !matrix.item.verified"
         id: forge
         with:
           path: .forge
           key: forge-client-1.20.1-47.4.10-v2
-      - if: "!matrix.item.early && steps.forge.outputs.cache-hit != 'true'"
+      - if: "!matrix.item.early && !matrix.item.verified && steps.forge.outputs.cache-hit != 'true'"
         run: python3 tools/install_forge.py .forge
       - if: matrix.item.early
         run: |
@@ -78,7 +78,13 @@ jobs:
         if: "!matrix.item.oss || (github.event_name != 'pull_request' && github.ref == 'refs/heads/main')"
         env:
           KEY: ${{ matrix.item.key }}
-        run: /usr/bin/python3 tools/build.py --fetch "$KEY"
+          VERIFIED: ${{ matrix.item.verified }}
+        run: |
+          if [[ "$VERIFIED" == true ]]; then
+            /usr/bin/python3 tools/private_patch.py stage "$KEY"
+          else
+            /usr/bin/python3 tools/build.py --fetch "$KEY"
+          fi
       - uses: actions/upload-artifact@v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:

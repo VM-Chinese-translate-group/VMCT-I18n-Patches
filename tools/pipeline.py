@@ -35,8 +35,11 @@ def plan(items, old, full=False):
         stamp = fingerprint(key)
         if not full and len(rows) == len(meta["compatibility"]) and all(r.get("sourceHash") == stamp for r in rows):
             continue
+        private = any(t.get("source","").startswith("oss://") for t in cfg["targets"])
+        record = ROOT/"verified"/key/"verification.json"
+        verified = private and record.is_file() and read(record).get("sourceHash") == stamp
         jobs.append(dict(key=key, artifact=key.replace("/", "--"), early=meta["type"]=="early",
-                         oss=any(t.get("source","").startswith("oss://") for t in cfg["targets"])))
+                         oss=private and not verified, verified=verified))
     return jobs
 
 

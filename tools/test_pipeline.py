@@ -98,6 +98,17 @@ class CompatibilityTest(unittest.TestCase):
         self.write("patches/sample/shared/lang/zh_cn.json",{"a":"汉化"})
         self.assertNotEqual(before,pipeline.fingerprint(self.key,self.root))
 
+    def test_verified_export_rejects_drift(self):
+        from private_patch import verify
+        archive = next(self.build().glob("*.zip"))
+        record = dict(sourceHash=SHA, sha256=build.digest(archive))
+        verify(self.key, SHA, archive, record)
+        with self.assertRaisesRegex(ValueError, "Stale"):
+            verify(self.key, SHA+"x", archive, record)
+        archive.write_bytes(b"changed")
+        with self.assertRaisesRegex(ValueError, "corrupt"):
+            verify(self.key, SHA, archive, record)
+
     def test_missing_implementation_and_retirement(self):
         with self.assertRaisesRegex(ValueError,"Missing build"):
             pipeline.assemble(self.items,{},self.root,self.root/"out",SHA)

@@ -42,3 +42,13 @@ python3 tools/build.py mts/forge-1.20.1/25.x --java-home "$JAVA_HOME" --librarie
 main 的构建全部通过后，同一模组本次生成的 ZIP 汇总到一个 `<模组>-<提交 SHA>` Release。未变实现继续引用旧制品。确认发布成功后统一提交 [Metadata](https://github.com/VM-Chinese-translate-group/VMCT-I18n-Metadata)，由其签名并同步 ESA。删除已管理实现会撤下相应行，仍被清单引用的历史制品受到保护。发布中断可重跑，检测到同标签文件内容不一致时会停止。
 
 迁移顺序为入口预览版、元数据校验、补丁主分支。切换后停止向旧模组分支推送，保留旧分支作为历史记录。新实现所用的原包和密钥均不应提交到仓库。
+
+### 私有原包的本地验证
+
+若 main 没有 MTS 输入桶的读取权限，将已授权的原包按摘要放进 .input，设置 JAVA_HOME 后运行以下命令。
+
+```sh
+python3 tools/private_patch.py export mts/forge-1.20.1/25.x --libraries "$HOME/.minecraft/libraries"
+```
+
+把 verified 下的补丁 ZIP 和验证记录一并提交。导出会重新核对全部目标并编译，禁止内嵌上游 JAR。CI 核对源码、制品摘要、清单和许可证后重新生成发布元数据。记录仅用于一致性检查，不代替代码审查或目录签名。实现、共享资源、公共工具或构建工作流改变后需要重新导出，否则回到 OSS 构建流程。
