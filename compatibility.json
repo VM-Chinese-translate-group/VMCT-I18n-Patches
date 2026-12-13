@@ -2,13 +2,16 @@
   "target": "super_early",
   "patchId": "vmct_i18n_super_early",
   "author": "VM汉化组",
-  "distribution": "offline",
-  "compatibility": [{
-    "targetVersion": "1.1.0",
-    "minecraft": "1.20.1",
-    "loader": "forge",
-    "forge": "47.4.10",
-    "side": "CLIENT",
-    "rendererSha256": "0352bcfe9bc1f907917282203a53f6b6b819d0e6a7129ab159e2213212a74356"
-  }]
+  "distribution": "early",
+  "compatibility": [
+    {
+      "targetVersion": "1.1.0",
+      "minecraft": "1.20.1",
+      "loader": "forge",
+      "forge": "47.4.10",
+      "side": "CLIENT",
+      "rendererSha256": "0352bcfe9bc1f907917282203a53f6b6b819d0e6a7129ab159e2213212a74356",
+      "targetSha256": "32f0bdd96be309a93884a9dc4123b42329ff53a344612adbffc54f7b01f7bfcc"
+    }
+  ]
 }

@@ -1,4 +1,4 @@
-name: Build Super Early offline patch
+name: Build Super Early automatic patch
 on:
   push:
     branches: [super_early]
@@ -51,5 +51,42 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "super_early-$GITHUB_SHA" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-            --title "Super Early 1.1.0 启动页中文补丁 1.0.0" --latest=false \
-            --notes "下载 installer.jar，使用 Java 17 执行 java -jar 安装器.jar 原版.jar 修改版.jar。备份并移出原版，仅把修改版放入 mods。详见 https://github.com/$GITHUB_REPOSITORY/tree/$GITHUB_SHA" dist/*
+            --title "Super Early 1.1.0 启动页中文补丁 1.0.1" --latest=false \
+            --notes "使用 VMCT-I18n 1.0.2-dev.6 或更高版本自动安装，退出后下次启动生效。手动安装可下载 installer.jar，使用 Java 17 执行 java -jar 安装器.jar 原版.jar 修改版.jar。备份并移出原版，仅把修改版放入 mods。详见 https://github.com/$GITHUB_REPOSITORY/tree/$GITHUB_SHA" dist/*.zip dist/*.jar dist/SHA256SUMS
+      - uses: actions/checkout@v4
+        with:
+          repository: VM-Chinese-translate-group/VMCT-I18n-Metadata
+          ref: main
+          ssh-key: ${{ secrets.METADATA_DEPLOY_KEY }}
+          path: metadata
+      - name: Update compatible patch versions
+        run: |
+          set -euo pipefail
+          target="$GITHUB_REF_NAME"
+          cd metadata
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 - "$target" <<'PY'
+          import json
+          import sys
+          from pathlib import Path
+          target = sys.argv[1]
+          destination = Path("mods") / (target + ".json")
+          updated = json.loads((Path("../dist") / destination.name).read_text())
+          old = json.loads(destination.read_text()) if destination.is_file() else []
+          def compatibility(row):
+              return tuple(row[key] for key in ("targetVersion", "minecraft", "loader", "forge"))
+          known = {compatibility(row) for row in updated}
+          rows = [row for row in old if compatibility(row) not in known] + updated
+          destination.parent.mkdir(exist_ok=True)
+          destination.write_text(json.dumps(sorted(rows, key=compatibility), indent=2) + "\n")
+          PY
+          git add "mods/$target.json"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update $target patch"
+          for attempt in {1..5}; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep "$attempt"
+          done
+          exit 1
