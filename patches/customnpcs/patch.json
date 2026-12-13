@@ -1,0 +1,7 @@
+{
+  "target": "customnpcs",
+  "patchId": "vmct_i18n_customnpcs",
+  "author": "VM汉化组",
+  "type": "runtime",
+  "languageNamespace": "customnpcs"
+}

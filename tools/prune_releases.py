@@ -119,7 +119,7 @@ def main():
         return
 
     for status in ("queued", "in_progress", "waiting", "pending"):
-        runs = api(f"repos/{repo}/actions/workflows/build.yml/runs?branch={target}&status={status}&per_page=1", token)
+        runs = api(f"repos/{repo}/actions/workflows/build.yml/runs?branch=main&status={status}&per_page=1", token)
         if runs["workflow_runs"]:
             print(f"Another {target} publication is active. Deferring cleanup.")
             return

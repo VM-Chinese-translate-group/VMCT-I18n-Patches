@@ -1,0 +1,160 @@
+{
+  "targetSha256": "dc9bac197864da55a76fd84ac5c5a5789afffcf7ea15a3831a08e651b0691e7b",
+  "sites": {
+    "xaero.pac.client.gui.MainMenu": [
+      {
+        "method": "m_7856_",
+        "descriptor": "()V",
+        "offset": 288,
+        "kind": "component",
+        "ordinal": 0,
+        "key": "screen.claim_config_shortcut",
+        "literal": "C"
+      },
+      {
+        "method": "drawPartyInfo",
+        "descriptor": "(Lnet/minecraft/client/gui/GuiGraphics;IIF)V",
+        "offset": 38,
+        "kind": "string",
+        "ordinal": 0,
+        "key": "text.unavailable",
+        "literal": "N/A"
+      },
+      {
+        "method": "drawClaimsInfo",
+        "descriptor": "(Lnet/minecraft/client/gui/GuiGraphics;IIF)V",
+        "offset": 433,
+        "kind": "string",
+        "ordinal": 0,
+        "key": "text.unavailable",
+        "literal": "N/A"
+      }
+    ],
+    "xaero.pac.common.packet.util.PacketConstants": [
+      {
+        "method": "<clinit>",
+        "descriptor": "()V",
+        "offset": 2,
+        "kind": "component",
+        "ordinal": 0,
+        "key": "connection.version_mismatch",
+        "literal": "Open Parties and Claims versions between server and client aren't compatible!"
+      }
+    ],
+    "xaero.pac.common.server.claims.command.ClaimsAboutCommand": [
+      {
+        "method": "lambda$register$5",
+        "descriptor": "()Lnet/minecraft/network/chat/Component;",
+        "offset": 3,
+        "kind": "component",
+        "ordinal": 0,
+        "key": "command.about_header",
+        "literal": "===== Open Parties and Claims"
+      }
+    ],
+    "xaero.pac.common.server.parties.command.AboutPartyCommand": [
+      {
+        "method": "lambda$register$18",
+        "descriptor": "(Lcom/mojang/brigadier/context/CommandContext;)I",
+        "offset": 239,
+        "kind": "component",
+        "ordinal": 1,
+        "key": "command.about_header",
+        "literal": "===== Open Parties and Claims"
+      },
+      {
+        "method": "lambda$register$18",
+        "descriptor": "(Lcom/mojang/brigadier/context/CommandContext;)I",
+        "offset": 674,
+        "kind": "component",
+        "ordinal": 6,
+        "key": "text.unavailable",
+        "literal": "N/A"
+      },
+      {
+        "method": "lambda$register$18",
+        "descriptor": "(Lcom/mojang/brigadier/context/CommandContext;)I",
+        "offset": 803,
+        "kind": "component",
+        "ordinal": 8,
+        "key": "text.unavailable",
+        "literal": "N/A"
+      },
+      {
+        "method": "lambda$register$8",
+        "descriptor": "(Lnet/minecraft/network/chat/Component;Lxaero/pac/common/server/parties/party/IServerParty;Lxaero/pac/common/server/player/localization/AdaptiveLocalizer;Lnet/minecraft/server/level/ServerPlayer;Lxaero/pac/common/parties/party/member/IPartyMember;)V",
+        "offset": 104,
+        "kind": "rank",
+        "ordinal": 2,
+        "evidence": "PartyMemberRank.toString"
+      }
+    ],
+    "xaero.pac.common.server.parties.command.MessagePartyCommand": [
+      {
+        "method": "lambda$register$4",
+        "descriptor": "(Lcom/mojang/brigadier/context/CommandContext;)I",
+        "offset": 121,
+        "kind": "rank",
+        "ordinal": 0,
+        "evidence": "makeConcatWithConstants"
+      }
+    ],
+    "xaero.pac.common.server.parties.command.RankPartyCommand": [
+      {
+        "method": "lambda$register$6",
+        "descriptor": "(Lcom/mojang/brigadier/context/CommandContext;)I",
+        "offset": 434,
+        "kind": "rank",
+        "ordinal": 2,
+        "evidence": "PartyMemberRank.toString"
+      }
+    ],
+    "xaero.pac.client.controls.XPACKeyBindings": [
+      {
+        "method": "<init>",
+        "descriptor": "()V",
+        "offset": 28,
+        "kind": "category",
+        "ordinal": 0,
+        "key": "controls.category",
+        "literal": "Open Parties and Claims"
+      }
+    ],
+    "xaero.pac.common.server.claims.player.ServerPlayerClaimWelcomer": [
+      {
+        "method": "onPlayerTick",
+        "descriptor": "(Lxaero/pac/common/server/player/data/ServerPlayerData;Lnet/minecraft/server/level/ServerPlayer;Lxaero/pac/common/server/IServerData;)V",
+        "offset": 361,
+        "kind": "manual",
+        "ordinal": 0,
+        "invoke": "xaero/pac/common/server/player/localization/AdaptiveLocalizer.getFor:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/Component;",
+        "evidence": "IServerClaimsManager.getFullName"
+      },
+      {
+        "method": "onPlayerTick",
+        "descriptor": "(Lxaero/pac/common/server/player/data/ServerPlayerData;Lnet/minecraft/server/level/ServerPlayer;Lxaero/pac/common/server/IServerData;)V",
+        "offset": 436,
+        "kind": "manual",
+        "ordinal": 0,
+        "invoke": "net/minecraft/network/chat/Component.m_237110_:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;"
+      }
+    ]
+  },
+  "ranks": {
+    "member": "MEMBER",
+    "claimer": "CLAIMER",
+    "moderator": "MODERATOR",
+    "admin": "ADMIN",
+    "owner": "OWNER"
+  },
+  "upstreamTranslations": {
+    "gui.xaero_pac_title_wilderness": {
+      "english": "Wilderness",
+      "origin": "xaero.pac.common.claims.ClaimsManager#getDefaultName(Ljava/util/UUID;ZZ)Lnet/minecraft/network/chat/Component;"
+    },
+    "gui.xaero.claims_welcome_message_format": {
+      "english": "%2$s %1$s %2$s",
+      "origin": "xaero.pac.common.server.claims.player.ServerPlayerClaimWelcomer#onPlayerTick(Lxaero/pac/common/server/player/data/ServerPlayerData;Lnet/minecraft/server/level/ServerPlayer;Lxaero/pac/common/server/IServerData;)V"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "vmct_i18n_openpartiesandclaims.screen.claim_config_shortcut": "C",
+  "vmct_i18n_openpartiesandclaims.text.unavailable": "N/A",
+  "vmct_i18n_openpartiesandclaims.connection.version_mismatch": "Open Parties and Claims versions between server and client aren't compatible!",
+  "vmct_i18n_openpartiesandclaims.command.about_header": "===== Open Parties and Claims",
+  "vmct_i18n_openpartiesandclaims.rank.member": "MEMBER",
+  "vmct_i18n_openpartiesandclaims.rank.claimer": "CLAIMER",
+  "vmct_i18n_openpartiesandclaims.rank.moderator": "MODERATOR",
+  "vmct_i18n_openpartiesandclaims.rank.admin": "ADMIN",
+  "vmct_i18n_openpartiesandclaims.rank.owner": "OWNER",
+  "vmct_i18n_openpartiesandclaims.controls.category": "Open Parties and Claims",
+  "gui.xaero_pac_title_wilderness": "Wilderness",
+  "gui.xaero.claims_welcome_message_format": "%2$s %1$s %2$s"
+}

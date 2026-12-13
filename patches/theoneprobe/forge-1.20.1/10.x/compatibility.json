@@ -1,0 +1,16 @@
+{
+  "minecraft": "1.20.1",
+  "loader": "forge",
+  "side": "CLIENT",
+  "loaderVersions": [
+    "47.4.10"
+  ],
+  "patchVersion": "1.0.2",
+  "targets": [
+    {
+      "version": "1.20.1-10.0.5",
+      "sha256": "acba70da4e61b4df44e2a04885d879d91127fb387635c8938bd7747b4af69247",
+      "source": "https://edge.forgecdn.net/files/9523/565/theoneprobe-1.20.1-10.0.5.jar"
+    }
+  ]
+}

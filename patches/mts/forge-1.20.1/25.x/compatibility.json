@@ -1,0 +1,16 @@
+{
+  "minecraft": "1.20.1",
+  "loader": "forge",
+  "side": "BOTH",
+  "loaderVersions": [
+    "47.4.10"
+  ],
+  "patchVersion": "1.0.3",
+  "targets": [
+    {
+      "version": "25.0.0",
+      "sha256": "bad08b8ddddfd2611ddaed5917b4049a55c040f93b3ab482c55b6e1a808ddc21",
+      "source": "oss://vmct-i18n-build-inputs/mts/forge-1.20.1-25.0.0.jar"
+    }
+  ]
+}

@@ -1,21 +1,43 @@
 name: Build and publish localization patch
 on:
   push:
-    branches: ['*', '!main', '!preview', '!stable']
+    branches: [main]
+  pull_request:
   workflow_dispatch:
-
 permissions:
   contents: read
-
 concurrency:
-  group: patch-${{ github.ref }}
+  group: unified-patches-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  build:
-    if: github.ref_type == 'branch' && !contains(github.ref_name, '/') && github.ref_name != 'main' && github.ref_name != 'preview' && github.ref_name != 'stable'
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    outputs:
+      jobs: ${{ steps.plan.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: VM-Chinese-translate-group/VMCT-I18n-Metadata
+          ref: main
+          path: metadata
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tools
+      - id: plan
+        run: |
+          echo "jobs=$(python3 tools/pipeline.py plan)" >> "$GITHUB_OUTPUT"
+  build:
+    needs: plan
+    if: needs.plan.outputs.jobs != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        item: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
     permissions:
       contents: read
       id-token: write
@@ -28,109 +50,73 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: actions/cache@v4
+        if: "!matrix.item.early"
         id: forge
         with:
           path: .forge
           key: forge-client-1.20.1-47.4.10-v2
-      - run: python3 install_forge.py .forge
-        if: steps.forge.outputs.cache-hit != 'true'
+      - if: "!matrix.item.early && steps.forge.outputs.cache-hit != 'true'"
+        run: python3 tools/install_forge.py .forge
+      - if: matrix.item.early
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk python3-pil
+          asm=org/ow2/asm/asm/9.7.1/asm-9.7.1.jar
+          forge=net/minecraftforge/fmlearlydisplay/1.20.1-47.4.10/fmlearlydisplay-1.20.1-47.4.10.jar
+          curl --create-dirs -fsSL --retry 3 "https://repo.maven.apache.org/maven2/$asm" -o ".forge/libraries/$asm"
+          curl --create-dirs -fsSL --retry 3 "https://maven.minecraftforge.net/$forge" -o ".forge/libraries/$forge"
+          echo "8cadd43ac5eb6d09de05faecca38b917a040bb9139c7edeb4cc81c740b713281  .forge/libraries/$asm" | sha256sum -c -
+          echo "eb28f2cfed8bd7636bf043cc8b6be03a1bdfd30861f3085e74dd429a5ba2b12c  .forge/libraries/$forge" | sha256sum -c -
       - uses: aliyun/setup-aliyun-cli-action@v1
-        if: github.ref_name == 'mts'
+        if: matrix.item.oss && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
       - uses: aliyun/configure-aliyun-credentials-action@v1
-        if: github.ref_name == 'mts'
+        if: matrix.item.oss && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
           oidc-provider-arn: ${{ vars.ALIYUN_OIDC_PROVIDER }}
           role-to-assume: ${{ vars.ALIYUN_INPUT_ROLE }}
-      - name: Build patch from checked upstream input
-        run: |
-          set -euo pipefail
-          target="$(python3 -c 'import json; print(json.load(open("compatibility.json"))["target"])')"
-          test "$target" = "$GITHUB_REF_NAME"
-          mkdir -p .input
-          case "$target" in
-            mts)
-              aliyun oss cp oss://vmct-i18n-build-inputs/mts/forge-1.20.1-25.0.0.jar .input/mts.jar \
-                --region cn-beijing --endpoint oss-cn-beijing.aliyuncs.com
-              echo "bad08b8ddddfd2611ddaed5917b4049a55c040f93b3ab482c55b6e1a808ddc21  .input/mts.jar" | sha256sum -c -
-              ;;
-            theoneprobe)
-              curl -fL --retry 2 https://edge.forgecdn.net/files/9523/565/theoneprobe-1.20.1-10.0.5.jar -o .input/theoneprobe.jar
-              ;;
-            openpartiesandclaims)
-              curl -fL --retry 2 https://cdn.modrinth.com/data/gF3BGWvG/versions/Ec8wDd9H/open-parties-and-claims-forge-1.20.1-0.33.0.jar \
-                -o .input/openpartiesandclaims.jar
-              ;;
-            *)
-              echo "Set the upstream resource and build command for $target." >&2
-              exit 1
-              ;;
-          esac
-          python3 build_patch.py "--$target" ".input/$target.jar" --libraries .forge/libraries --java-home "$JAVA_HOME"
-          python3 stage_patch.py compatibility.json build/vmct-i18n/*.zip dist "$GITHUB_SHA"
+      - name: Verify targets and build
+        if: "!matrix.item.oss || (github.event_name != 'pull_request' && github.ref == 'refs/heads/main')"
+        env:
+          KEY: ${{ matrix.item.key }}
+        run: /usr/bin/python3 tools/build.py --fetch "$KEY"
       - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
-          name: checked-patch
-          path: dist/
+          name: ${{ matrix.item.artifact }}
+          path: dist/${{ matrix.item.key }}/
           if-no-files-found: error
-
   publish:
-    needs: build
+    needs: [plan, build]
+    if: >-
+      always() && !cancelled() && github.ref == 'refs/heads/main' &&
+      github.event_name != 'pull_request' && needs.plan.result == 'success' &&
+      (needs.build.result == 'success' || needs.plan.outputs.jobs == '[]')
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v4
         with:
-          name: checked-patch
-          path: dist
-      - name: Publish immutable patch asset
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          tag="$GITHUB_REF_NAME-$GITHUB_SHA"
-          if ! gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-              --title "$GITHUB_REF_NAME localization patch" --latest=false dist/*.zip
-          else
-            mkdir checked
-            gh release download "$tag" -R "$GITHUB_REPOSITORY" --pattern 'vmct-i18n-*.zip' --dir checked
-            cmp dist/*.zip checked/*.zip
-          fi
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        if: needs.plan.outputs.jobs != '[]'
+        with:
+          path: artifacts
       - uses: actions/checkout@v4
         with:
           repository: VM-Chinese-translate-group/VMCT-I18n-Metadata
           ref: main
           ssh-key: ${{ secrets.METADATA_DEPLOY_KEY }}
           path: metadata
-      - name: Update compatible patch versions
+      - env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          set -euo pipefail
-          target="$GITHUB_REF_NAME"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          python3 tools/pipeline.py publish
           cd metadata
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          python3 - "$target" <<'PY'
-          import json
-          import sys
-          from pathlib import Path
-          target = sys.argv[1]
-          destination = Path("mods") / (target + ".json")
-          updated = json.loads((Path("../dist") / destination.name).read_text())
-          old = json.loads(destination.read_text()) if destination.is_file() else []
-          def compatibility(row):
-              return tuple(row[key] for key in ("targetVersion", "minecraft", "loader", "forge"))
-          known = {compatibility(row) for row in updated}
-          rows = [row for row in old if compatibility(row) not in known] + updated
-          destination.parent.mkdir(exist_ok=True)
-          destination.write_text(json.dumps(sorted(rows, key=compatibility), indent=2) + "\n")
-          PY
-          git add "mods/$target.json"
+          git add -- mods
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Update $target patch"
-          for attempt in {1..5}; do
-            git pull --rebase origin main
-            if git push origin HEAD:main; then exit 0; fi
-            sleep "$attempt"
-          done
-          exit 1
+          git commit -m "Update localization patches from $GITHUB_SHA"
+          git push origin HEAD:main
