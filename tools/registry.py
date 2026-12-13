@@ -43,12 +43,15 @@ def expand(meta, config):
             rows.append(dict(targetVersion=check(t["version"]), targetSha256=t["sha256"],
                              minecraft=check(config["minecraft"]), loader=check(config["loader"]),
                              forge=check(v), side=side))
-    return dict(meta, compatibility=rows)
+    definition = dict(meta, compatibility=rows)
+    if "contentPacks" in config:
+        definition["contentPacks"] = config["contentPacks"]
+    return definition
 
 
 def combinations(target, row):
     sides = ["CLIENT", "SERVER"] if row["side"] == "BOTH" else [row["side"]]
-    return [(target, row["targetVersion"], row["minecraft"], row["loader"], row["forge"], s)
+    return [(target, row["targetVersion"], row["minecraft"], row["loader"], row["forge"], s, row["targetSha256"])
             for s in sides]
 
 

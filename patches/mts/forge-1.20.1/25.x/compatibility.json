@@ -12,5 +12,19 @@
       "sha256": "bad08b8ddddfd2611ddaed5917b4049a55c040f93b3ab482c55b6e1a808ddc21",
       "source": "oss://vmct-i18n-build-inputs/mts/forge-1.20.1-25.0.0.jar"
     }
-  ]
+  ],
+  "contentPacks": {
+    "MTS Official Pack": [
+      "V29"
+    ],
+    "MTS Official Combat Pack": [
+      "Beta1"
+    ],
+    "Belroft Motors": [
+      "Mk-17-5"
+    ],
+    "Official Automobile Pack": [
+      "V3"
+    ]
+  }
 }

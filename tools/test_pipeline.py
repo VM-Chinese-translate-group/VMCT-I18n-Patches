@@ -74,6 +74,19 @@ class CompatibilityTest(unittest.TestCase):
         items = registry.registry(self.root)
         self.assertEqual([len(d["compatibility"]) for d, _ in items.values()], [4,4])
 
+    def test_same_version_different_digest(self):
+        # The files report the same version but have different SHA-256 values.
+        first, second = self.config["targets"]
+        first["version"] = second["version"]
+        self.write("patches/"+self.key+"/compatibility.json",dict(self.config, targets=[first]))
+        self.write("patches/sample/forge-1.20.1/other/compatibility.json",
+                   dict(self.config, targets=[second], patchVersion="1.0.1"))
+        items = registry.registry(self.root)
+        self.assertEqual(len(items), 2)
+        self.write("patches/sample/forge-1.20.1/other/compatibility.json",dict(self.config, targets=[first]))
+        with self.assertRaisesRegex(ValueError, "Overlap"):
+            registry.registry(self.root)
+
     def test_overlap_client_and_both(self):
         other=dict(self.config,side="CLIENT")
         self.write("patches/sample/forge-1.20.1/other/compatibility.json",other)

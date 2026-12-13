@@ -51,7 +51,12 @@ def fetch(t, inputs, online):
 
 
 def prepare(impl, work, definition, cfg):
-    shutil.copytree(impl, work, ignore=shutil.ignore_patterns("__pycache__"))
+    # Materialize the common platform sources before copying variant-only mixins.
+    base = impl.parent/"shared/base"
+    ignore = shutil.ignore_patterns("__pycache__")
+    if base.is_dir():
+        shutil.copytree(base, work, ignore=ignore)
+    shutil.copytree(impl, work, dirs_exist_ok=True, ignore=ignore)
     shutil.copy(ROOT/"LICENSE", work)
     (work/"VERSION").write_text(cfg["patchVersion"])
     (work/"compatibility.json").write_text(json.dumps(definition, ensure_ascii=False, indent=2)+"\n", encoding="utf8")

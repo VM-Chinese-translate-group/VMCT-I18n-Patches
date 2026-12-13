@@ -4,7 +4,8 @@
 
 | 模组 | 当前目标版本 | 类型 | 运行端 |
 | --- | --- | --- | --- |
-| [Immersive Vehicles](patches/mts/forge-1.20.1/25.x/) | 25.0.0 | runtime | 双端 |
+| [Immersive Vehicles 原构建](patches/mts/forge-1.20.1/25.x/) | 25.0.0（bad08b8d…） | runtime | 双端 |
+| [Immersive Vehicles CurseForge 10155457](patches/mts/forge-1.20.1/25.x-curseforge/) | 25.0.0（8205be49…） | runtime | 双端 |
 | [Custom NPCs](patches/customnpcs/forge-1.20.1/20260711/) | 1.20.1.20260711 | runtime | 双端 |
 | [The One Probe](patches/theoneprobe/forge-1.20.1/10.x/) | 1.20.1-10.0.5 | runtime | 客户端 |
 | [Open Parties and Claims](patches/openpartiesandclaims/forge-1.20.1/0.33.x/) | 0.33.0 | runtime | 双端 |
@@ -14,7 +15,7 @@
 
 1. 在 `patches/<模组 ID>/patch.json` 维护作者、补丁 ID、类型和可选的语言命名空间。
 2. 在 `<加载器>-<Minecraft 版本>/<实现>/compatibility.json` 的 `targets` 追加精确版本号、SHA-256 和下载地址。参考 [MTS 清单](patches/mts/forge-1.20.1/25.x/compatibility.json)。同一实现的目标和 `loaderVersions` 取笛卡尔积。目录名只用于组织文件，入口不会用它做范围匹配。
-3. 检查来源索引和注入点，运行构建。构建会对每个目标单独校验、编译并比较所有 ZIP 条目。只要一项失败，整套实现停止发布。若需拆分，复制实现目录并将不兼容版本移到新目录。相同目标、游戏版本、加载器版本和运行端只能匹配一次。
+3. 检查来源索引和注入点，运行构建。构建会对每个目标单独校验、编译并比较所有 ZIP 条目。只要一项失败，整套实现停止发布。若需拆分，复制实现目录并将不兼容版本移到新目录。相同目标、原包 SHA-256、游戏版本、加载器版本和运行端只能匹配一次。同一版本号的不同构建使用不同摘要，未知原包不加载。
 4. 修改补丁内容时更新实现的 `patchVersion`。在 PR 中记录验证的版本、界面和运行端。
 
 `shared/lang/*.json` 在模组内共享。平台的 `shared/lang` 依次覆盖同名键，实现目录的 `lang` 优先级最高。构建在临时目录合并，原始语言文件不变。
@@ -22,6 +23,8 @@
 - `runtime` 通过实例入口加载 Mixin、类和资源。每个实现的 build_patch.py 负责上游专属检查。
 - `resource` 只打包 assets 下的资源，可只提供语言文件，无需 Java 构建脚本。
 - `early` 当前仅适用于 Super Early。渲染类样本和原包分别校验，单个实现绑定一个已审计原包。另一个版本需单独建目录。退出后更新，安装器和 ZIP 均不直接放入 mods。其点阵译文位于 [zh_cn.properties](patches/super_early/shared/lang/zh_cn.properties)。
+
+MTS 的两个构建共用平台目录 shared/base 下的编译脚本、来源索引和公共源码。各自目录只存差异文件及兼容清单。入口 1.0.2-dev.8 起同时识别两种 25.0.0 构建，按 JAR 内容自动选择 1.0.3（原构建）或 1.0.4（CurseForge 正式版）。
 
 ## 本地验证
 

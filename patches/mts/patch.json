@@ -2,19 +2,5 @@
   "target": "mts",
   "patchId": "vmct_i18n_patches",
   "author": "VM汉化组",
-  "contentPacks": {
-    "MTS Official Pack": [
-      "V29"
-    ],
-    "MTS Official Combat Pack": [
-      "Beta1"
-    ],
-    "Belroft Motors": [
-      "Mk-17-5"
-    ],
-    "Official Automobile Pack": [
-      "V3"
-    ]
-  },
   "type": "runtime"
 }

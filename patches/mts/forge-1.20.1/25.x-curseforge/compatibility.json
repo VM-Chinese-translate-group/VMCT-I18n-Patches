@@ -1,0 +1,31 @@
+{
+  "minecraft": "1.20.1",
+  "loader": "forge",
+  "side": "BOTH",
+  "loaderVersions": [
+    "47.4.10"
+  ],
+  "patchVersion": "1.0.4",
+  "targets": [
+    {
+      "version": "25.0.0",
+      "sha256": "8205be492cb27899a72f802f8f402a0296f5c876e6b9b3a3ea350e1c413a9684",
+      "source": "https://mediafilez.forgecdn.net/files/10155/457/Immersive-Vehicles-1.20.1-25.0.0.jar"
+    }
+  ],
+  "contentPacks": {
+    "MTS Official Pack": [
+      "V29",
+      "V30"
+    ],
+    "MTS Official Combat Pack": [
+      "Beta1"
+    ],
+    "Belroft Motors": [
+      "Mk-17-5"
+    ],
+    "Official Automobile Pack": [
+      "V3"
+    ]
+  }
+}

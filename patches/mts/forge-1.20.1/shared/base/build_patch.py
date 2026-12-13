@@ -224,6 +224,10 @@ def build(args):
     author = definition["author"].replace("\\", "\\\\")
     origins = load_json(HERE / "origins.json")
     supported_mts = sorted({row["targetVersion"] for row in definition["compatibility"]})
+    hashes = {row["targetSha256"] for row in definition["compatibility"]
+              if row["targetVersion"] == args.target_version}
+    if sha256(args.mts.read_bytes()).hexdigest() not in hashes:
+        raise ValueError(f"Unexpected MTS input for {args.target_version}")
     with ZipFile(args.mts) as original:
         manifest = original.read("META-INF/MANIFEST.MF").decode()
         if f"Implementation-Version: {args.target_version}" not in manifest.splitlines():
@@ -247,6 +251,10 @@ def build(args):
     texture_keys = {row[0] for layout in origins["texture_resources"].values() for row in layout["labels"]}
     if set(origins["literals"]) | set(origins["dynamic"]) | panel_keys | readout_keys | texture_keys != english.keys():
         raise ValueError("Record source locations for every catalog key in origins.json.")
+    hashes = {row["targetSha256"] for row in definition["compatibility"]
+              if row["targetVersion"] == args.target_version}
+    if sha256(args.mts.read_bytes()).hexdigest() not in hashes:
+        raise ValueError(f"Unexpected MTS input for {args.target_version}")
     with ZipFile(args.mts) as original:
         for path, labels in panel_resources.items():
             expected = Counter({english[key]: count for key, count in labels.items()})
